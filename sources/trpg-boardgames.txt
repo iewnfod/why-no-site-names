@@ -1,0 +1,41 @@
+# 跑团(TRPG)与桌游
+# TRPG & Board Games
+# section: 游戏 · 桌游
+# section: Games · Tabletop
+
+DOMAIN-SUFFIX,goddessfantasy.net,纯美苹果园
+DOMAIN-SUFFIX,cnmods.net,魔都TRPG
+DOMAIN-SUFFIX,wiki.cnmods.org,魔都Wiki
+DOMAIN-SUFFIX,dicecho.com,骰声回响
+DOMAIN-SUFFIX,dicecho.io,骰声回响
+DOMAIN-SUFFIX,trow.cc,The Ring of Wonder
+DOMAIN-SUFFIX,bbs.nga.cn,NGA玩家社区
+DOMAIN-SUFFIX,gcores.com,机核 GCORES
+DOMAIN-SUFFIX,roll20.net,Roll20
+DOMAIN-SUFFIX,foundryvtt.com,Foundry VTT
+DOMAIN-SUFFIX,dndbeyond.com,D&D Beyond
+DOMAIN-SUFFIX,drivethrurpg.com,DriveThruRPG
+DOMAIN-SUFFIX,fantasygrounds.com,Fantasy Grounds
+DOMAIN-SUFFIX,chaosium.com,Chaosium
+DOMAIN-SUFFIX,paizo.com,Paizo
+DOMAIN-SUFFIX,d20pfsrd.com,d20PFSRD
+DOMAIN-SUFFIX,dmsguild.com,DM's Guild
+DOMAIN-SUFFIX,donjon.bin.sh,donjon RPG Tools
+DOMAIN-SUFFIX,dandwiki.com,D&D Wiki
+DOMAIN-SUFFIX,forgottenrealms.fandom.com,Forgotten Realms Wiki
+DOMAIN-SUFFIX,wizardsofthecoast.com,Wizards of the Coast
+DOMAIN-SUFFIX,criticalrole.com,Critical Role
+DOMAIN-SUFFIX,demiplane.com,Demiplane
+DOMAIN-SUFFIX,alchemyrpg.com,Alchemy RPG
+DOMAIN-SUFFIX,rpgbot.net,RPGBOT
+DOMAIN-SUFFIX,5esrd.com,5eSRD
+DOMAIN-SUFFIX,dnd5e.wikidot.com,D&D 5e Wiki
+DOMAIN-SUFFIX,owlbear.rodeo,Owlbear Rodeo
+DOMAIN-SUFFIX,swordworld.com,Sword World(ソード・ワールド)
+DOMAIN-SUFFIX,boardgamegeek.com,BoardGameGeek
+DOMAIN-SUFFIX,boardgamearena.com,Board Game Arena
+DOMAIN-SUFFIX,tabletopsimulator.com,Tabletop Simulator
+DOMAIN-SUFFIX,tabletopplayground.com,Tabletop Playground
+DOMAIN-SUFFIX,kickstarter.com,Kickstarter
+DOMAIN-SUFFIX,gamefound.com,Gamefound
+DOMAIN-SUFFIX,modian.com,摩点

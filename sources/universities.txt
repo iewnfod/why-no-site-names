@@ -1,0 +1,45 @@
+# 海外高校官网
+# University Official Sites (International)
+# section: 高校 · 学术
+# section: Universities · Academia
+
+DOMAIN-SUFFIX,mit.edu,MIT
+DOMAIN-SUFFIX,stanford.edu,Stanford University
+DOMAIN-SUFFIX,berkeley.edu,UC Berkeley
+DOMAIN-SUFFIX,cmu.edu,Carnegie Mellon University
+DOMAIN-SUFFIX,caltech.edu,Caltech
+DOMAIN-SUFFIX,harvard.edu,Harvard University
+DOMAIN-SUFFIX,yale.edu,Yale University
+DOMAIN-SUFFIX,princeton.edu,Princeton University
+DOMAIN-SUFFIX,columbia.edu,Columbia University
+DOMAIN-SUFFIX,upenn.edu,University of Pennsylvania
+DOMAIN-SUFFIX,cornell.edu,Cornell University
+DOMAIN-SUFFIX,uchicago.edu,University of Chicago
+DOMAIN-SUFFIX,jhu.edu,Johns Hopkins University
+DOMAIN-SUFFIX,duke.edu,Duke University
+DOMAIN-SUFFIX,northwestern.edu,Northwestern University
+DOMAIN-SUFFIX,nyu.edu,NYU
+DOMAIN-SUFFIX,gatech.edu,Georgia Tech
+DOMAIN-SUFFIX,illinois.edu,UIUC
+DOMAIN-SUFFIX,uiuc.edu,UIUC
+DOMAIN-SUFFIX,umich.edu,University of Michigan
+DOMAIN-SUFFIX,washington.edu,University of Washington
+DOMAIN-SUFFIX,ucla.edu,UCLA
+DOMAIN-SUFFIX,ucsd.edu,UC San Diego
+DOMAIN-SUFFIX,utexas.edu,UT Austin
+DOMAIN-SUFFIX,purdue.edu,Purdue University
+DOMAIN-SUFFIX,ox.ac.uk,University of Oxford
+DOMAIN-SUFFIX,cam.ac.uk,University of Cambridge
+DOMAIN-SUFFIX,ic.ac.uk,Imperial College London
+DOMAIN-SUFFIX,ucl.ac.uk,UCL
+DOMAIN-SUFFIX,ed.ac.uk,University of Edinburgh
+DOMAIN-SUFFIX,ethz.ch,ETH Zürich
+DOMAIN-SUFFIX,epfl.ch,EPFL
+DOMAIN-SUFFIX,tum.de,慕尼黑工业大学
+DOMAIN-SUFFIX,rwth-aachen.de,亚琛工业大学
+DOMAIN-SUFFIX,kaist.ac.kr,KAIST
+DOMAIN-SUFFIX,snu.ac.kr,首尔国立大学
+DOMAIN-SUFFIX,u-tokyo.ac.jp,东京大学
+DOMAIN-SUFFIX,kyoto-u.ac.jp,京都大学
+DOMAIN-SUFFIX,nus.edu.sg,新加坡国立大学
+DOMAIN-SUFFIX,ntu.edu.sg,南洋理工大学

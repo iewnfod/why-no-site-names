@@ -1,0 +1,15 @@
+# 包管理、编程语言与运行时
+# Package Managers, Programming Languages & Runtimes
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,npmjs.com,npm
+DOMAIN-SUFFIX,pypi.org,PyPI
+DOMAIN-SUFFIX,docker.com,Docker
+DOMAIN-SUFFIX,rust-lang.org,Rust
+DOMAIN-SUFFIX,go.dev,Go
+DOMAIN-SUFFIX,golang.org,Go
+DOMAIN-SUFFIX,nodejs.org,Node.js
+DOMAIN-SUFFIX,python.org,Python
+DOMAIN-SUFFIX,docs.python.org,Python Docs
+DOMAIN-SUFFIX,openjdk.org,OpenJDK

@@ -1,0 +1,13 @@
+# 微软、苹果与应用商店
+# Microsoft, Apple & App Stores
+# section: 云 · 厂商 · 网络
+# section: Cloud · Vendors · Network
+
+DOMAIN-SUFFIX,microsoft.com,Microsoft
+DOMAIN-SUFFIX,apps.microsoft.com,Microsoft Store
+DOMAIN-SUFFIX,office.com,Microsoft 365
+DOMAIN-SUFFIX,apple.com,Apple
+DOMAIN-SUFFIX,play.google.com,Google Play
+DOMAIN-SUFFIX,uptodown.com,Uptodown
+DOMAIN-SUFFIX,sj.qq.com,应用宝
+DOMAIN-SUFFIX,pc.qq.com,腾讯软件中心

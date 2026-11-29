@@ -1,0 +1,19 @@
+# 港澳台高校
+# Universities (Hong Kong, Macao & Taiwan)
+# section: 高校 · 学术
+# section: Universities · Academia
+
+DOMAIN-SUFFIX,hku.hk,香港大学
+DOMAIN-SUFFIX,cuhk.edu.hk,香港中文大学
+DOMAIN-SUFFIX,hkust.hk,香港科技大学
+DOMAIN-SUFFIX,hkust.edu.hk,香港科技大学
+DOMAIN-SUFFIX,polyu.edu.hk,香港理工大学
+DOMAIN-SUFFIX,cityu.edu.hk,香港城市大学
+DOMAIN-SUFFIX,hkbu.edu.hk,香港浸会大学
+DOMAIN-SUFFIX,um.edu.mo,澳门大学
+DOMAIN-SUFFIX,ntu.edu.tw,台湾大学
+DOMAIN-SUFFIX,nthu.edu.tw,清华大学(台湾)
+DOMAIN-SUFFIX,nycu.edu.tw,阳明交通大学
+DOMAIN-SUFFIX,hkuportal.hku.hk,HKU Portal
+DOMAIN-SUFFIX,moodle.hku.hk,HKU Moodle
+DOMAIN-SUFFIX,lib.hku.hk,HKU Libraries

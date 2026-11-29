@@ -1,0 +1,22 @@
+# 国内科技媒体与数码
+# Tech Media & Gadgets (China)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,smzdm.com,什么值得买
+DOMAIN-SUFFIX,ithome.com,IT之家
+DOMAIN-SUFFIX,msdn.itellyou.cn,MSDN 我告诉你
+DOMAIN-SUFFIX,next.itellyou.cn,Next 我告诉你
+DOMAIN-SUFFIX,uupdump.net,UUP dump
+DOMAIN-SUFFIX,36kr.com,36氪
+DOMAIN-SUFFIX,sspai.com,少数派
+DOMAIN-SUFFIX,huxiu.com,虎嗅
+DOMAIN-SUFFIX,ifanr.com,爱范儿
+DOMAIN-SUFFIX,geekpark.net,极客公园
+DOMAIN-SUFFIX,cnbeta.com.tw,cnBeta
+DOMAIN-SUFFIX,infoq.cn,InfoQ 中文站
+DOMAIN-SUFFIX,51cto.com,51CTO
+DOMAIN-SUFFIX,chiphell.com,Chiphell(CHH)
+DOMAIN-SUFFIX,zealer.com,ZEALER
+DOMAIN-SUFFIX,zol.com.cn,中关村在线
+DOMAIN-SUFFIX,pconline.com.cn,太平洋电脑网

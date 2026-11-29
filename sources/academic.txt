@@ -1,0 +1,24 @@
+# 学术与科研
+# Academic & Research
+# section: 高校 · 学术
+# section: Universities · Academia
+
+DOMAIN-SUFFIX,scholar.google.com,Google Scholar
+DOMAIN-SUFFIX,arxiv.org,arXiv
+DOMAIN-SUFFIX,dl.acm.org,ACM Digital Library
+DOMAIN-SUFFIX,ieeexplore.ieee.org,IEEE Xplore
+DOMAIN-SUFFIX,link.springer.com,Springer Link
+DOMAIN-SUFFIX,nature.com,Nature
+DOMAIN-SUFFIX,science.org,Science
+DOMAIN-SUFFIX,semanticscholar.org,Semantic Scholar
+DOMAIN-SUFFIX,connectedpapers.com,Connected Papers
+DOMAIN-SUFFIX,researchgate.net,ResearchGate
+DOMAIN-SUFFIX,academia.edu,Academia.edu
+DOMAIN-SUFFIX,zotero.org,Zotero
+DOMAIN-SUFFIX,mendeley.com,Mendeley
+DOMAIN-SUFFIX,doi.org,DOI
+DOMAIN-SUFFIX,britannica.com,Britannica
+DOMAIN-SUFFIX,cnki.net,中国知网
+DOMAIN-SUFFIX,wanfangdata.com.cn,万方数据
+DOMAIN-SUFFIX,cqvip.com,维普
+DOMAIN-SUFFIX,zdic.net,汉典

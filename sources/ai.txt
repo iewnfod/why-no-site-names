@@ -1,0 +1,51 @@
+# AI 平台(海外)
+# AI Platforms (International)
+# section: AI
+
+DOMAIN-SUFFIX,openai.com,OpenAI
+DOMAIN-SUFFIX,chatgpt.com,ChatGPT
+DOMAIN-SUFFIX,anthropic.com,Anthropic
+DOMAIN-SUFFIX,claude.ai,Claude
+DOMAIN-SUFFIX,gemini.google.com,Google Gemini
+DOMAIN-SUFFIX,aistudio.google.com,Google AI Studio
+DOMAIN-SUFFIX,deepmind.com,Google DeepMind
+DOMAIN-SUFFIX,x.ai,xAI
+DOMAIN-SUFFIX,grok.com,Grok
+DOMAIN-SUFFIX,mistral.ai,Mistral AI
+DOMAIN-SUFFIX,perplexity.ai,Perplexity
+DOMAIN-SUFFIX,poe.com,Poe
+DOMAIN-SUFFIX,character.ai,Character.AI
+DOMAIN-SUFFIX,lmarena.ai,LMArena
+DOMAIN-SUFFIX,huggingface.co,Hugging Face
+DOMAIN-SUFFIX,replicate.com,Replicate
+DOMAIN-SUFFIX,openrouter.ai,OpenRouter
+DOMAIN-SUFFIX,together.ai,Together AI
+DOMAIN-SUFFIX,fireworks.ai,Fireworks AI
+DOMAIN-SUFFIX,groq.com,Groq
+DOMAIN-SUFFIX,cerebras.ai,Cerebras
+DOMAIN-SUFFIX,sambanova.ai,SambaNova
+DOMAIN-SUFFIX,novita.ai,Novita AI
+DOMAIN-SUFFIX,deepinfra.com,DeepInfra
+DOMAIN-SUFFIX,cohere.com,Cohere
+DOMAIN-SUFFIX,you.com,You.com
+DOMAIN-SUFFIX,phind.com,Phind
+DOMAIN-SUFFIX,exa.ai,Exa
+DOMAIN-SUFFIX,midjourney.com,Midjourney
+DOMAIN-SUFFIX,stability.ai,Stability AI
+DOMAIN-SUFFIX,suno.com,Suno
+DOMAIN-SUFFIX,leonardo.ai,Leonardo.Ai
+DOMAIN-SUFFIX,runwayml.com,Runway
+DOMAIN-SUFFIX,elevenlabs.io,ElevenLabs
+DOMAIN-SUFFIX,heygen.com,HeyGen
+DOMAIN-SUFFIX,cursor.com,Cursor
+DOMAIN-SUFFIX,windsurf.com,Windsurf(现为 Devin)
+DOMAIN-SUFFIX,codeium.com,Codeium(现为 Devin)
+DOMAIN-SUFFIX,v0.dev,v0
+DOMAIN-SUFFIX,ollama.com,Ollama
+DOMAIN-SUFFIX,lmstudio.ai,LM Studio
+DOMAIN-SUFFIX,jan.ai,Jan
+DOMAIN-SUFFIX,sillytavern.app,SillyTavern
+DOMAIN-SUFFIX,sider.ai,Sider
+DOMAIN-SUFFIX,monica.im,Monica
+DOMAIN-SUFFIX,deepl.com,DeepL
+DOMAIN-SUFFIX,copilot.microsoft.com,Microsoft Copilot

@@ -1,0 +1,39 @@
+# 学习与教程(国际)
+# Learning & Tutorials (International)
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,w3schools.com,W3Schools
+DOMAIN-SUFFIX,geeksforgeeks.org,GeeksforGeeks
+DOMAIN-SUFFIX,scribd.com,Scribd
+DOMAIN-SUFFIX,tutorialspoint.com,TutorialsPoint
+DOMAIN-SUFFIX,freecodecamp.org,freeCodeCamp
+DOMAIN-SUFFIX,codecademy.com,Codecademy
+DOMAIN-SUFFIX,coursera.org,Coursera
+DOMAIN-SUFFIX,edx.org,edX
+DOMAIN-SUFFIX,udemy.com,Udemy
+DOMAIN-SUFFIX,khanacademy.org,Khan Academy
+DOMAIN-SUFFIX,udacity.com,Udacity
+DOMAIN-SUFFIX,pluralsight.com,Pluralsight
+DOMAIN-SUFFIX,brilliant.org,Brilliant
+DOMAIN-SUFFIX,duolingo.com,Duolingo
+DOMAIN-SUFFIX,theodinproject.com,The Odin Project
+DOMAIN-SUFFIX,roadmap.sh,roadmap.sh
+DOMAIN-SUFFIX,w3.org,W3C
+DOMAIN-SUFFIX,whatwg.org,WHATWG
+DOMAIN-SUFFIX,css-tricks.com,CSS-Tricks
+DOMAIN-SUFFIX,smashingmagazine.com,Smashing Magazine
+DOMAIN-SUFFIX,baeldung.com,Baeldung
+DOMAIN-SUFFIX,spring.io,Spring
+DOMAIN-SUFFIX,vuejs.org,Vue.js
+DOMAIN-SUFFIX,react.dev,React
+DOMAIN-SUFFIX,angular.dev,Angular
+DOMAIN-SUFFIX,svelte.dev,Svelte
+DOMAIN-SUFFIX,djangoproject.com,Django
+DOMAIN-SUFFIX,flask.palletsprojects.com,Flask
+DOMAIN-SUFFIX,laravel.com,Laravel
+DOMAIN-SUFFIX,rubyonrails.org,Ruby on Rails
+DOMAIN-SUFFIX,php.net,PHP
+DOMAIN-SUFFIX,tensorflow.org,TensorFlow
+DOMAIN-SUFFIX,pytorch.org,PyTorch
+DOMAIN-SUFFIX,scikit-learn.org,scikit-learn

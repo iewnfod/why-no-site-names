@@ -1,0 +1,28 @@
+# 在线评测(OJ)与编程竞赛
+# Online Judges (OJ) & Competitive Programming
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,luogu.com.cn,洛谷
+DOMAIN-SUFFIX,leetcode.cn,力扣
+DOMAIN-SUFFIX,leetcode.com,LeetCode
+DOMAIN-SUFFIX,acwing.com,AcWing
+DOMAIN-SUFFIX,nowcoder.com,牛客网
+DOMAIN-SUFFIX,vijos.org,Vijos
+DOMAIN-SUFFIX,loj.ac,LibreOJ
+DOMAIN-SUFFIX,oi-wiki.org,OI Wiki
+DOMAIN-SUFFIX,usaco.org,USACO
+DOMAIN-SUFFIX,codeforces.com,Codeforces
+DOMAIN-SUFFIX,atcoder.jp,AtCoder
+DOMAIN-SUFFIX,codechef.com,CodeChef
+DOMAIN-SUFFIX,hackerrank.com,HackerRank
+DOMAIN-SUFFIX,hackerearth.com,HackerEarth
+DOMAIN-SUFFIX,spoj.com,SPOJ
+DOMAIN-SUFFIX,cses.fi,CSES
+DOMAIN-SUFFIX,dmoj.ca,DMOJ
+DOMAIN-SUFFIX,kaggle.com,Kaggle
+DOMAIN-SUFFIX,codewars.com,Codewars
+DOMAIN-SUFFIX,exercism.org,Exercism
+DOMAIN-SUFFIX,projecteuler.net,Project Euler
+DOMAIN-SUFFIX,adventofcode.com,Advent of Code
+DOMAIN-SUFFIX,icpc.global,ICPC

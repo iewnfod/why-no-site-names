@@ -1,0 +1,7 @@
+# 金融支付
+# Finance & Payments
+# section: 生活 · 消费 · 软件
+# section: Lifestyle · Shopping · Software
+
+DOMAIN-SUFFIX,alipay.com,支付宝
+DOMAIN-SUFFIX,unionpay.com,银联

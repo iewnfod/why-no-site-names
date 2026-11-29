@@ -1,0 +1,31 @@
+# AI 平台(国内)
+# AI Platforms (China)
+# section: AI
+
+DOMAIN-SUFFIX,deepseek.com,DeepSeek
+DOMAIN-SUFFIX,bigmodel.cn,智谱 BigModel
+DOMAIN-SUFFIX,chatglm.cn,智谱清言
+DOMAIN-SUFFIX,z.ai,Z.ai
+DOMAIN-SUFFIX,kimi.com,Kimi
+DOMAIN-SUFFIX,moonshot.cn,Moonshot AI
+DOMAIN-SUFFIX,moonshot.ai,Moonshot AI
+DOMAIN-SUFFIX,qwen.ai,Qwen
+DOMAIN-SUFFIX,tongyi.aliyun.com,通义千问
+DOMAIN-SUFFIX,qianwen.aliyun.com,通义千问
+DOMAIN-SUFFIX,doubao.com,豆包
+DOMAIN-SUFFIX,volcengine.com,火山引擎
+DOMAIN-SUFFIX,yiyan.baidu.com,文心助手
+DOMAIN-SUFFIX,xinghuo.xfyun.cn,讯飞星火
+DOMAIN-SUFFIX,iflytek.com,科大讯飞
+DOMAIN-SUFFIX,hunyuan.tencent.com,腾讯混元
+DOMAIN-SUFFIX,yuanbao.tencent.com,腾讯元宝
+DOMAIN-SUFFIX,stepfun.com,阶跃星辰
+DOMAIN-SUFFIX,minimaxi.com,MiniMax
+DOMAIN-SUFFIX,minimax.io,MiniMax
+DOMAIN-SUFFIX,lingyiwanwu.com,零一万物
+DOMAIN-SUFFIX,01.ai,01.AI
+DOMAIN-SUFFIX,sensetime.com,商汤科技
+DOMAIN-SUFFIX,siliconflow.cn,硅基流动
+DOMAIN-SUFFIX,siliconflow.com,SiliconFlow
+DOMAIN-SUFFIX,metaso.cn,秘塔AI搜索
+DOMAIN-SUFFIX,tiangong.cn,天工

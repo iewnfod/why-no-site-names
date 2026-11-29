@@ -1,0 +1,17 @@
+# AI 模型竞技场与排行榜(赛博斗蛐蛐)
+# AI Model Arenas & Leaderboards (model-vs-model battles)
+# section: AI
+
+DOMAIN-SUFFIX,artificialanalysis.ai,Artificial Analysis
+DOMAIN-SUFFIX,swe-marathon.org,SWE-Marathon
+DOMAIN-SUFFIX,socpk.com,SOCPK(极客湾)
+DOMAIN-SUFFIX,livebench.ai,LiveBench
+DOMAIN-SUFFIX,swebench.com,SWE-bench
+DOMAIN-SUFFIX,arcprize.org,ARC Prize
+DOMAIN-SUFFIX,aider.chat,Aider
+DOMAIN-SUFFIX,matharena.ai,MathArena
+DOMAIN-SUFFIX,tbench.ai,Terminal-Bench
+DOMAIN-SUFFIX,lastexam.ai,Humanity's Last Exam
+DOMAIN-SUFFIX,simple-bench.com,SimpleBench
+DOMAIN-SUFFIX,epoch.ai,Epoch AI
+DOMAIN-SUFFIX,scale.com,Scale AI

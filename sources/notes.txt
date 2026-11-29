@@ -1,0 +1,20 @@
+# 笔记与协作文档
+# Notes & Collaborative Documents
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,logseq.com,Logseq
+DOMAIN-SUFFIX,affine.pro,AFFiNE
+DOMAIN-SUFFIX,anytype.io,Anytype
+DOMAIN-SUFFIX,b3log.org,B3log
+DOMAIN-SUFFIX,joplinapp.org,Joplin
+DOMAIN-SUFFIX,wolai.com,我来 wolai
+DOMAIN-SUFFIX,yuque.com,语雀
+DOMAIN-SUFFIX,flowus.cn,Flowus
+DOMAIN-SUFFIX,shimo.im,石墨文档
+DOMAIN-SUFFIX,kdocs.cn,金山文档
+DOMAIN-SUFFIX,feishu.cn,飞书
+DOMAIN-SUFFIX,dingtalk.com,钉钉
+DOMAIN-SUFFIX,notion.site,Notion
+DOMAIN-SUFFIX,notion.so,Notion
+DOMAIN-SUFFIX,obsidian.md,Obsidian

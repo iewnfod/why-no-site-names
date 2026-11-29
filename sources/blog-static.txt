@@ -1,0 +1,16 @@
+# 博客与静态站点部署
+# Blogs & Static Site Hosting
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,wordpress.com,WordPress
+DOMAIN-SUFFIX,wordpress.org,WordPress
+DOMAIN-SUFFIX,hugo.com,Hugo
+DOMAIN-SUFFIX,gohugo.io,Hugo
+DOMAIN-SUFFIX,jekyllrb.com,Jekyll
+DOMAIN-SUFFIX,hexo.io,Hexo
+DOMAIN-SUFFIX,vercel.app,Vercel
+DOMAIN-SUFFIX,vercel.com,Vercel
+DOMAIN-SUFFIX,netlify.app,Netlify
+DOMAIN-SUFFIX,netlify.com,Netlify
+DOMAIN-SUFFIX,dokploy.com,Dokploy

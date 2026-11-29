@@ -1,0 +1,11 @@
+# 数据库
+# Databases
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,mysql.com,MySQL
+DOMAIN-SUFFIX,postgresql.org,PostgreSQL
+DOMAIN-SUFFIX,redis.io,Redis
+DOMAIN-SUFFIX,valkey.io,Valkey
+DOMAIN-SUFFIX,mongodb.com,MongoDB
+DOMAIN-SUFFIX,sqlite.org,SQLite

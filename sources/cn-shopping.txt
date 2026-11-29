@@ -1,0 +1,20 @@
+# 国内电商与生活服务
+# E-commerce & Life Services (China)
+# section: 生活 · 消费 · 软件
+# section: Lifestyle · Shopping · Software
+
+DOMAIN-SUFFIX,taobao.com,淘宝
+DOMAIN-SUFFIX,tmall.com,天猫
+DOMAIN-SUFFIX,jd.com,京东
+DOMAIN-SUFFIX,pinduoduo.com,拼多多
+DOMAIN-SUFFIX,suning.com,苏宁易购
+DOMAIN-SUFFIX,vip.com,唯品会
+DOMAIN-SUFFIX,dewu.com,得物
+DOMAIN-SUFFIX,2.taobao.com,闲鱼
+DOMAIN-SUFFIX,1688.com,阿里巴巴1688
+DOMAIN-SUFFIX,aliexpress.com,速卖通
+DOMAIN-SUFFIX,shein.com,SHEIN
+DOMAIN-SUFFIX,meituan.com,美团
+DOMAIN-SUFFIX,dianping.com,大众点评
+DOMAIN-SUFFIX,ele.me,饿了么
+DOMAIN-SUFFIX,ctrip.com,携程

@@ -1,0 +1,16 @@
+# 灰色软件站（破解 / 盗版 / 网盘导流类）
+# Gray software sites (cracked / pirated / cloud-drive referral)
+# 本文件默认不参与构建：`node build.ts --with-optional` 才会包含。
+# Excluded from the default build; pass `node build.ts --with-optional` to include it.
+# 收录仅为把域名映射为名称，不代表本项目认可其内容；请自行评估所在地法律风险。
+# Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping.
+# section: optional
+
+DOMAIN-SUFFIX,ghxi.com,果核剥壳
+DOMAIN-SUFFIX,52pojie.cn,吾爱破解
+DOMAIN-SUFFIX,pcbeta.com,远景论坛
+DOMAIN-SUFFIX,zd423.com,ZDFans
+DOMAIN-SUFFIX,423down.com,423down
+DOMAIN-SUFFIX,xclient.info,XClient
+DOMAIN-SUFFIX,assrt.net,伪射手网
+DOMAIN-SUFFIX,xiaobaipan.com,小白盘

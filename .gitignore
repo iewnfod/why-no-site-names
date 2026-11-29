@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node (this project is zero-dependency; listed only in case tooling is added)
+node_modules/
+npm-debug.log*
+
+# Build output — published by CI to the `dist` / `dist-all` branches, never committed
+dist/
+
+# Never commit personal scratch files
+*.local
+
+# AI tools
+.opencode/
+.lumina/

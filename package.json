@@ -1,0 +1,20 @@
+{
+  "name": "site-name-rules",
+  "version": "0.1.0",
+  "description": "Community-maintained domain → website display-name rules (Clash-style), built to JSON / TOML / YAML / JS",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "build": "node build.ts",
+    "build:all": "node build.ts --with-optional",
+    "check": "node build.ts --check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iewnfod/why-no-site-names"
+  }
+}

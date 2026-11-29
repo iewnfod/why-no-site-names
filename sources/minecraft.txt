@@ -1,0 +1,31 @@
+# Minecraft 生态
+# Minecraft Ecosystem
+# section: 游戏 · 桌游
+# section: Games · Tabletop
+
+DOMAIN-SUFFIX,minecraft.net,Minecraft 官网
+DOMAIN-SUFFIX,mojang.com,Mojang
+DOMAIN-SUFFIX,minecraft.wiki,Minecraft Wiki
+DOMAIN-SUFFIX,mcmod.cn,MC百科
+DOMAIN-SUFFIX,modrinth.com,Modrinth
+DOMAIN-SUFFIX,hmcl.huangyuhui.net,HMCL
+DOMAIN-SUFFIX,pcl2.aoe.top,Plain Craft Launcher 2
+DOMAIN-SUFFIX,prismlauncher.org,Prism Launcher
+DOMAIN-SUFFIX,gdlauncher.com,GDLauncher
+DOMAIN-SUFFIX,atlauncher.com,ATLauncher
+DOMAIN-SUFFIX,feed-the-beast.com,Feed The Beast
+DOMAIN-SUFFIX,technicpack.net,Technic
+DOMAIN-SUFFIX,papermc.io,PaperMC
+DOMAIN-SUFFIX,spigotmc.org,SpigotMC
+DOMAIN-SUFFIX,bukkit.org,Bukkit
+DOMAIN-SUFFIX,fabricmc.net,Fabric
+DOMAIN-SUFFIX,quiltmc.org,Quilt
+DOMAIN-SUFFIX,neoforged.net,NeoForge
+DOMAIN-SUFFIX,minecraftforge.net,Minecraft Forge
+DOMAIN-SUFFIX,spongepowered.org,Sponge
+DOMAIN-SUFFIX,purpurmc.org,Purpur
+DOMAIN-SUFFIX,velocitypowered.com,Velocity
+DOMAIN-SUFFIX,klpbbs.com,苦力怕论坛
+DOMAIN-SUFFIX,minebbs.com,MineBBS
+DOMAIN-SUFFIX,mcnav.net,MCNav
+DOMAIN-SUFFIX,mcsmanager.com,MCSManager

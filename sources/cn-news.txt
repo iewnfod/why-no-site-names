@@ -1,0 +1,10 @@
+# 国内新闻资讯
+# News (China)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,people.com.cn,人民网
+DOMAIN-SUFFIX,xinhuanet.com,新华网
+DOMAIN-SUFFIX,thepaper.cn,澎湃新闻
+DOMAIN-SUFFIX,chinanews.com.cn,中国新闻网
+DOMAIN-SUFFIX,china.com.cn,中国网

@@ -1,0 +1,61 @@
+# 开源镜像站
+# Open Source Mirrors
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,mirrors.tuna.tsinghua.edu.cn,清华大学开源软件镜像站
+DOMAIN-SUFFIX,mirrors.sjtug.sjtu.edu.cn,上海交通大学开源镜像站
+DOMAIN-SUFFIX,mirror.sjtu.edu.cn,上海交通大学开源镜像站
+DOMAIN-SUFFIX,mirrors.nju.edu.cn,南京大学开源镜像站
+DOMAIN-SUFFIX,mirrors.zju.edu.cn,浙江大学开源镜像站
+DOMAIN-SUFFIX,mirrors.ustc.edu.cn,中国科学技术大学开源镜像站
+DOMAIN-SUFFIX,mirrors.pku.edu.cn,北京大学开源镜像站
+DOMAIN-SUFFIX,mirrors.bfsu.edu.cn,北京外国语大学开源镜像站
+DOMAIN-SUFFIX,mirrors.xjtu.edu.cn,西安交通大学软件镜像站
+DOMAIN-SUFFIX,mirrors.cqu.edu.cn,重庆大学开源镜像站
+DOMAIN-SUFFIX,mirrors.sdu.edu.cn,山东大学镜像站
+DOMAIN-SUFFIX,mirrors.hust.edu.cn,华中科技大学开源镜像站
+DOMAIN-SUFFIX,mirrors.hit.edu.cn,哈尔滨工业大学开源镜像站
+DOMAIN-SUFFIX,mirrors.bupt.edu.cn,北京邮电大学开源镜像站
+DOMAIN-SUFFIX,mirrors.jlu.edu.cn,吉林大学开源镜像站
+DOMAIN-SUFFIX,mirror.lzu.edu.cn,兰州大学开源镜像站
+DOMAIN-SUFFIX,mirror.bit.edu.cn,北京理工大学开源镜像站
+DOMAIN-SUFFIX,mirror.iscas.ac.cn,中科院软件所镜像站
+# 海外 · 全球 CDN / 基础架构
+DOMAIN-SUFFIX,cloudflaremirrors.com,Cloudflare Mirrors
+DOMAIN-SUFFIX,mirrors.edge.kernel.org,kernel.org 边缘镜像
+DOMAIN-SUFFIX,mirrors.kernel.org,kernel.org 镜像
+# 海外 · 云服务商 / 科技公司
+DOMAIN-SUFFIX,mirrors.xtom.hk,xTom
+DOMAIN-SUFFIX,mirrors.xtom.de,xTom
+DOMAIN-SUFFIX,mirrors.xtom.ee,xTom
+DOMAIN-SUFFIX,mirrors.xtom.sg,xTom
+DOMAIN-SUFFIX,mirrors.xtom.au,xTom
+DOMAIN-SUFFIX,mirror.yandex.ru,Yandex Mirror
+DOMAIN-SUFFIX,mirrors.aliyun.com,阿里云镜像站
+DOMAIN-SUFFIX,mirrors.huaweicloud.com,华为云镜像站
+# 海外 · 北美高校 / 科研机构
+DOMAIN-SUFFIX,mirrors.mit.edu,MIT SIPB Mirrors
+DOMAIN-SUFFIX,mirrors.osuosl.org,Oregon State University OSL
+DOMAIN-SUFFIX,ftp.osuosl.org,Oregon State University OSL
+DOMAIN-SUFFIX,mirror.csclub.uwaterloo.ca,University of Waterloo CS Club
+DOMAIN-SUFFIX,mirror.cpsc.ucalgary.ca,University of Calgary
+DOMAIN-SUFFIX,mirror.math.princeton.edu,Princeton University Math
+DOMAIN-SUFFIX,cosmos.cites.illinois.edu,UIUC
+DOMAIN-SUFFIX,mirror.cc.columbia.edu,Columbia University
+DOMAIN-SUFFIX,archive.linux.duke.edu,Duke University
+DOMAIN-SUFFIX,www.club.cc.cmu.edu,Carnegie Mellon University
+# 海外 · 欧洲高校 / 科研机构
+DOMAIN-SUFFIX,linuxsoft.cern.ch,CERN
+DOMAIN-SUFFIX,mirror.accum.se,Academic Computer Club - Umeå University
+DOMAIN-SUFFIX,ftp.acc.umu.se,Academic Computer Club - Umeå University
+DOMAIN-SUFFIX,ftp.fau.de,FAU Erlangen-Nürnberg
+DOMAIN-SUFFIX,mirror.slu.cz,Silesian University in Opava
+DOMAIN-SUFFIX,ftp.agdsn.de,TU Dresden (AG DSN)
+DOMAIN-SUFFIX,mirror.transip.net,TransIP
+DOMAIN-SUFFIX,mirror.previder.nl,Previder
+# 海外 · 亚太及其他地区
+DOMAIN-SUFFIX,ftp.jaist.ac.jp,JAIST
+DOMAIN-SUFFIX,ftp.nara.wide.ad.jp,Nara Institute of Science and Technology
+DOMAIN-SUFFIX,mirror.ufs.ac.za,University of the Free State
+DOMAIN-SUFFIX,ftp.leg.uct.ac.za,University of Cape Town

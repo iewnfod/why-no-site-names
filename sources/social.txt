@@ -1,0 +1,15 @@
+# 国际社交与通讯
+# Social Networks & Messaging (International)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,x.com,X
+DOMAIN-SUFFIX,twitter.com,X (Twitter)
+DOMAIN-SUFFIX,facebook.com,Facebook
+DOMAIN-SUFFIX,instagram.com,Instagram
+DOMAIN-SUFFIX,linkedin.com,LinkedIn
+DOMAIN-SUFFIX,telegram.org,Telegram
+DOMAIN-SUFFIX,t.me,Telegram
+DOMAIN-SUFFIX,discord.com,Discord
+DOMAIN-SUFFIX,discord.gg,Discord
+DOMAIN-SUFFIX,gmail.com,Gmail

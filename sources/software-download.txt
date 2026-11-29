@@ -1,0 +1,13 @@
+# 软件下载与资源社区
+# Software Downloads & Resource Communities
+# section: 生活 · 消费 · 软件
+# section: Lifestyle · Shopping · Software
+
+DOMAIN-SUFFIX,bbs.kafan.cn,卡饭论坛
+DOMAIN-SUFFIX,appinn.com,小众软件
+DOMAIN-SUFFIX,iplaysoft.com,异次元软件世界
+DOMAIN-SUFFIX,xbeta.info,善用佳软
+DOMAIN-SUFFIX,macwk.com,MacWK
+DOMAIN-SUFFIX,subhd.com,SubHD
+DOMAIN-SUFFIX,zimuku.org,字幕库
+DOMAIN-SUFFIX,opensubtitles.org,OpenSubtitles

@@ -1,0 +1,12 @@
+# 浏览器官网
+# Browser Official Sites
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,zen-browser.app,Zen Browser
+DOMAIN-SUFFIX,vivaldi.com,Vivaldi
+DOMAIN-SUFFIX,opera.com,Opera
+DOMAIN-SUFFIX,arc.net,Arc
+DOMAIN-SUFFIX,floorp.app,Floorp
+DOMAIN-SUFFIX,librewolf.net,LibreWolf
+DOMAIN-SUFFIX,waterfox.net,Waterfox

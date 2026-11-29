@@ -1,0 +1,13 @@
+# 国际视频、音频、游戏与生活服务
+# Video, Audio, Gaming & Life Services (International)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,youtube.com,YouTube
+DOMAIN-SUFFIX,youtu.be,YouTube
+DOMAIN-SUFFIX,music.youtube.com,YouTube Music
+DOMAIN-SUFFIX,spotify.com,Spotify
+DOMAIN-SUFFIX,steampowered.com,Steam
+DOMAIN-SUFFIX,epicgames.com,Epic Games
+DOMAIN-SUFFIX,booking.com,Booking.com
+DOMAIN-SUFFIX,amazon.com,Amazon

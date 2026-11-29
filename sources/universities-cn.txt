@@ -1,0 +1,45 @@
+# 国内高校官网
+# University Official Sites (China)
+# section: 高校 · 学术
+# section: Universities · Academia
+
+DOMAIN-SUFFIX,tsinghua.edu.cn,清华大学
+DOMAIN-SUFFIX,pku.edu.cn,北京大学
+DOMAIN-SUFFIX,fudan.edu.cn,复旦大学
+DOMAIN-SUFFIX,sjtu.edu.cn,上海交通大学
+DOMAIN-SUFFIX,zju.edu.cn,浙江大学
+DOMAIN-SUFFIX,ustc.edu.cn,中国科学技术大学
+DOMAIN-SUFFIX,nju.edu.cn,南京大学
+DOMAIN-SUFFIX,whu.edu.cn,武汉大学
+DOMAIN-SUFFIX,hust.edu.cn,华中科技大学
+DOMAIN-SUFFIX,xjtu.edu.cn,西安交通大学
+DOMAIN-SUFFIX,nwpu.edu.cn,西北工业大学
+DOMAIN-SUFFIX,xidian.edu.cn,西安电子科技大学
+DOMAIN-SUFFIX,scu.edu.cn,四川大学
+DOMAIN-SUFFIX,uestc.edu.cn,电子科技大学
+DOMAIN-SUFFIX,jlu.edu.cn,吉林大学
+DOMAIN-SUFFIX,hit.edu.cn,哈尔滨工业大学
+DOMAIN-SUFFIX,sysu.edu.cn,中山大学
+DOMAIN-SUFFIX,nudt.edu.cn,国防科技大学
+DOMAIN-SUFFIX,buaa.edu.cn,北京航空航天大学
+DOMAIN-SUFFIX,bupt.edu.cn,北京邮电大学
+DOMAIN-SUFFIX,bnu.edu.cn,北京师范大学
+DOMAIN-SUFFIX,ruc.edu.cn,中国人民大学
+DOMAIN-SUFFIX,cuc.edu.cn,中国传媒大学
+DOMAIN-SUFFIX,cau.edu.cn,中国农业大学
+DOMAIN-SUFFIX,bfsu.edu.cn,北京外国语大学
+DOMAIN-SUFFIX,ecnu.edu.cn,华东师范大学
+DOMAIN-SUFFIX,seu.edu.cn,东南大学
+DOMAIN-SUFFIX,tongji.edu.cn,同济大学
+DOMAIN-SUFFIX,nankai.edu.cn,南开大学
+DOMAIN-SUFFIX,tju.edu.cn,天津大学
+DOMAIN-SUFFIX,csu.edu.cn,中南大学
+DOMAIN-SUFFIX,cqu.edu.cn,重庆大学
+DOMAIN-SUFFIX,neu.edu.cn,东北大学
+DOMAIN-SUFFIX,dlut.edu.cn,大连理工大学
+DOMAIN-SUFFIX,sdu.edu.cn,山东大学
+DOMAIN-SUFFIX,ouc.edu.cn,中国海洋大学
+DOMAIN-SUFFIX,lzu.edu.cn,兰州大学
+DOMAIN-SUFFIX,swjtu.edu.cn,西南交通大学
+DOMAIN-SUFFIX,suda.edu.cn,苏州大学
+DOMAIN-SUFFIX,shu.edu.cn,上海大学

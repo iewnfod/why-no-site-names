@@ -1,0 +1,37 @@
+# 游戏平台、媒体与模组
+# Game Platforms, Media & Mods
+# section: 游戏 · 桌游
+# section: Games · Tabletop
+
+DOMAIN-SUFFIX,itch.io,itch.io
+DOMAIN-SUFFIX,gog.com,GOG
+DOMAIN-SUFFIX,unity.com,Unity
+DOMAIN-SUFFIX,unity3d.com,Unity
+DOMAIN-SUFFIX,unrealengine.com,Unreal Engine
+DOMAIN-SUFFIX,godotengine.org,Godot
+DOMAIN-SUFFIX,xiaoheihe.cn,小黑盒
+DOMAIN-SUFFIX,steampy.com,SteamPy
+DOMAIN-SUFFIX,sonkwo.com,杉果游戏
+DOMAIN-SUFFIX,steamdb.info,SteamDB
+DOMAIN-SUFFIX,steamcommunity.com,Steam 社区
+DOMAIN-SUFFIX,keylol.com,其乐 Keylol
+DOMAIN-SUFFIX,indienova.com,indienova
+DOMAIN-SUFFIX,gamersky.com,游民星空
+DOMAIN-SUFFIX,3dmgame.com,3DM
+DOMAIN-SUFFIX,ali213.net,游侠网
+DOMAIN-SUFFIX,vgtime.com,游戏时光
+DOMAIN-SUFFIX,yystv.cn,游研社
+DOMAIN-SUFFIX,ign.com,IGN
+DOMAIN-SUFFIX,gamespot.com,GameSpot
+DOMAIN-SUFFIX,polygon.com,Polygon
+DOMAIN-SUFFIX,nexusmods.com,Nexus Mods
+DOMAIN-SUFFIX,moddb.com,ModDB
+DOMAIN-SUFFIX,gamebanana.com,GameBanana
+DOMAIN-SUFFIX,curseforge.com,CurseForge
+DOMAIN-SUFFIX,thunderstore.io,Thunderstore
+DOMAIN-SUFFIX,speedrun.com,speedrun.com
+DOMAIN-SUFFIX,howlongtobeat.com,HowLongToBeat
+DOMAIN-SUFFIX,humblebundle.com,Humble Bundle
+DOMAIN-SUFFIX,fanatical.com,Fanatical
+DOMAIN-SUFFIX,greenmangaming.com,GreenManGaming
+DOMAIN-SUFFIX,indiegala.com,IndieGala

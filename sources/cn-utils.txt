@@ -1,0 +1,11 @@
+# 国内工具、网盘与安全
+# Tools, Cloud Storage & Security (China)
+# section: 生活 · 消费 · 软件
+# section: Lifestyle · Shopping · Software
+
+DOMAIN-SUFFIX,pan.baidu.com,百度网盘
+DOMAIN-SUFFIX,alipan.com,阿里云盘
+DOMAIN-SUFFIX,115.com,115网盘
+DOMAIN-SUFFIX,xunlei.com,迅雷
+DOMAIN-SUFFIX,360.cn,360
+DOMAIN-SUFFIX,youdao.com,网易有道

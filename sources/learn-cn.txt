@@ -1,0 +1,19 @@
+# 学习与教程(国内)
+# Learning & Tutorials (China)
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,w3school.com.cn,W3School 中文
+DOMAIN-SUFFIX,liaoxuefeng.com,廖雪峰的官方网站
+DOMAIN-SUFFIX,yiibai.com,易百教程
+DOMAIN-SUFFIX,imooc.com,慕课网
+DOMAIN-SUFFIX,time.geekbang.org,极客时间
+DOMAIN-SUFFIX,icourse163.org,中国大学MOOC
+DOMAIN-SUFFIX,xuetangx.com,学堂在线
+DOMAIN-SUFFIX,study.163.com,网易云课堂
+DOMAIN-SUFFIX,ke.qq.com,腾讯课堂
+DOMAIN-SUFFIX,hujiang.com,沪江
+DOMAIN-SUFFIX,shanbay.com,扇贝
+DOMAIN-SUFFIX,baicizhan.com,百词斩
+DOMAIN-SUFFIX,kekenet.com,可可英语
+DOMAIN-SUFFIX,gushiwen.cn,古文岛(原古诗文网)

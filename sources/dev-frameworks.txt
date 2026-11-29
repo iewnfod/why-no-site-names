@@ -1,0 +1,37 @@
+# 前端框架与开发工具官网
+# Front-end Frameworks & Dev Tool Official Sites
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,vitepress.dev,VitePress
+DOMAIN-SUFFIX,vuepress.vuejs.org,VuePress
+DOMAIN-SUFFIX,nuxt.com,Nuxt
+DOMAIN-SUFFIX,nextjs.org,Next.js
+DOMAIN-SUFFIX,astro.build,Astro
+DOMAIN-SUFFIX,vitejs.dev,Vite
+DOMAIN-SUFFIX,typescriptlang.org,TypeScript
+DOMAIN-SUFFIX,bun.sh,Bun
+DOMAIN-SUFFIX,deno.com,Deno
+DOMAIN-SUFFIX,biomejs.dev,Biome
+DOMAIN-SUFFIX,eslint.org,ESLint
+DOMAIN-SUFFIX,prettier.io,Prettier
+DOMAIN-SUFFIX,tailwindcss.com,Tailwind CSS
+DOMAIN-SUFFIX,daisyui.com,daisyUI
+DOMAIN-SUFFIX,heroui.com,HeroUI
+DOMAIN-SUFFIX,shadcn.com,shadcn/ui
+DOMAIN-SUFFIX,radix-ui.com,Radix UI
+DOMAIN-SUFFIX,mantine.dev,Mantine
+DOMAIN-SUFFIX,mui.com,MUI
+DOMAIN-SUFFIX,ant.design,Ant Design
+DOMAIN-SUFFIX,element-plus.org,Element Plus
+DOMAIN-SUFFIX,naiveui.com,Naive UI
+DOMAIN-SUFFIX,solidjs.com,SolidJS
+DOMAIN-SUFFIX,remix.run,Remix
+DOMAIN-SUFFIX,gatsbyjs.com,Gatsby
+DOMAIN-SUFFIX,docusaurus.io,Docusaurus
+DOMAIN-SUFFIX,pnpm.io,pnpm
+DOMAIN-SUFFIX,yarnpkg.com,Yarn
+DOMAIN-SUFFIX,vitest.dev,Vitest
+DOMAIN-SUFFIX,playwright.dev,Playwright
+DOMAIN-SUFFIX,cypress.io,Cypress
+DOMAIN-SUFFIX,storybook.js.org,Storybook

@@ -1,0 +1,37 @@
+# 开发者社区与代码托管
+# Developer Communities & Code Hosting
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,github.com,GitHub
+DOMAIN-SUFFIX,github.io,GitHub Pages
+DOMAIN-SUFFIX,githubusercontent.com,GitHub
+DOMAIN-SUFFIX,gitlab.com,GitLab
+DOMAIN-SUFFIX,forgejo.org,Forgejo
+DOMAIN-SUFFIX,gitee.com,Gitee
+DOMAIN-SUFFIX,stackoverflow.com,Stack Overflow
+DOMAIN-SUFFIX,serverfault.com,Server Fault
+DOMAIN-SUFFIX,superuser.com,Super User
+DOMAIN-SUFFIX,stackexchange.com,Stack Exchange
+DOMAIN-SUFFIX,csdn.net,CSDN
+DOMAIN-SUFFIX,cnblogs.com,博客园
+DOMAIN-SUFFIX,juejin.cn,稀土掘金
+DOMAIN-SUFFIX,v2ex.com,V2EX
+DOMAIN-SUFFIX,segmentfault.com,SegmentFault
+DOMAIN-SUFFIX,oschina.net,开源中国
+DOMAIN-SUFFIX,mozilla.org,Mozilla
+DOMAIN-SUFFIX,developer.mozilla.org,MDN Web Docs
+DOMAIN-SUFFIX,learn.microsoft.com,Microsoft Learn
+DOMAIN-SUFFIX,developer.apple.com,Apple Developer
+DOMAIN-SUFFIX,developer.huawei.com,华为开发者
+DOMAIN-SUFFIX,openharmony.cn,OpenHarmony
+DOMAIN-SUFFIX,tuna.moe,清华大学TUNA协会
+DOMAIN-SUFFIX,mirrors.cernet.edu.cn,教育网联合镜像站
+DOMAIN-SUFFIX,archlinuxcn.org,Arch Linux CN
+DOMAIN-SUFFIX,hacker-news.firebaseio.com,Hacker News
+DOMAIN-SUFFIX,news.ycombinator.com,Hacker News
+DOMAIN-SUFFIX,runoob.com,菜鸟教程
+DOMAIN-SUFFIX,sourceforge.net,SourceForge
+DOMAIN-SUFFIX,codeberg.org,Codeberg
+DOMAIN-SUFFIX,launchpad.net,Launchpad
+DOMAIN-SUFFIX,gnu.org,GNU

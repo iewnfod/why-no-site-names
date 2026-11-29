@@ -1,0 +1,12 @@
+# 操作系统与服务器软件
+# Operating Systems & Server Software
+# section: 开发 · 技术
+# section: Development · Technology
+
+DOMAIN-SUFFIX,archlinux.org,Arch Linux
+DOMAIN-SUFFIX,debian.org,Debian
+DOMAIN-SUFFIX,ubuntu.com,Ubuntu
+DOMAIN-SUFFIX,redhat.com,Red Hat
+DOMAIN-SUFFIX,nginx.org,NGINX
+DOMAIN-SUFFIX,apache.org,Apache
+DOMAIN-SUFFIX,readthedocs.io,Read the Docs

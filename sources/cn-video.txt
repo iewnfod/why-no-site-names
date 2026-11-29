@@ -1,0 +1,15 @@
+# 国内视频、音频与直播
+# Video, Audio & Live Streaming (China)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,kugou.com,酷狗音乐
+DOMAIN-SUFFIX,kuwo.cn,酷我音乐
+DOMAIN-SUFFIX,iqiyi.com,爱奇艺
+DOMAIN-SUFFIX,iq.com,iQIYI
+DOMAIN-SUFFIX,youku.com,优酷
+DOMAIN-SUFFIX,mgtv.com,芒果TV
+DOMAIN-SUFFIX,cctv.com,央视网
+DOMAIN-SUFFIX,yangshipin.cn,央视频
+DOMAIN-SUFFIX,miguvideo.com,咪咕视频
+DOMAIN-SUFFIX,ximalaya.com,喜马拉雅
