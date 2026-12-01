@@ -1,0 +1,100 @@
+# 中国政府机构
+# Government Institutions (China)
+# section: 政府 · 机构
+# section: Government · Institutions
+
+# 中央 · 门户
+DOMAIN,www.gov.cn,中国政府网
+
+# 国务院组成部门
+DOMAIN-SUFFIX,fmprc.gov.cn,外交部
+DOMAIN-SUFFIX,mod.gov.cn,国防部
+DOMAIN-SUFFIX,ndrc.gov.cn,国家发展和改革委员会
+DOMAIN-SUFFIX,moe.gov.cn,教育部
+DOMAIN-SUFFIX,most.gov.cn,科学技术部
+DOMAIN-SUFFIX,miit.gov.cn,工业和信息化部
+DOMAIN-SUFFIX,neac.gov.cn,国家民族事务委员会
+DOMAIN-SUFFIX,mps.gov.cn,公安部
+DOMAIN-SUFFIX,mca.gov.cn,民政部
+DOMAIN-SUFFIX,moj.gov.cn,司法部
+DOMAIN-SUFFIX,mof.gov.cn,财政部
+DOMAIN-SUFFIX,mohrss.gov.cn,人力资源和社会保障部
+DOMAIN-SUFFIX,mnr.gov.cn,自然资源部
+DOMAIN-SUFFIX,mee.gov.cn,生态环境部
+DOMAIN-SUFFIX,mohurd.gov.cn,住房和城乡建设部
+DOMAIN-SUFFIX,mot.gov.cn,交通运输部
+DOMAIN-SUFFIX,mwr.gov.cn,水利部
+DOMAIN-SUFFIX,moa.gov.cn,农业农村部
+DOMAIN-SUFFIX,mofcom.gov.cn,商务部
+DOMAIN-SUFFIX,mct.gov.cn,文化和旅游部
+DOMAIN-SUFFIX,nhc.gov.cn,国家卫生健康委员会
+DOMAIN-SUFFIX,mva.gov.cn,退役军人事务部
+DOMAIN-SUFFIX,mem.gov.cn,应急管理部
+DOMAIN-SUFFIX,pbc.gov.cn,中国人民银行
+DOMAIN-SUFFIX,audit.gov.cn,审计署
+
+# 直属特设机构 · 直属机构
+DOMAIN-SUFFIX,sasac.gov.cn,国务院国有资产监督管理委员会
+DOMAIN-SUFFIX,customs.gov.cn,海关总署
+DOMAIN-SUFFIX,chinatax.gov.cn,国家税务总局
+DOMAIN-SUFFIX,samr.gov.cn,国家市场监督管理总局
+DOMAIN-SUFFIX,nfra.gov.cn,国家金融监督管理总局
+DOMAIN-SUFFIX,csrc.gov.cn,中国证券监督管理委员会
+DOMAIN-SUFFIX,nrta.gov.cn,国家广播电视总局
+DOMAIN-SUFFIX,sport.gov.cn,国家体育总局
+DOMAIN-SUFFIX,stats.gov.cn,国家统计局
+DOMAIN-SUFFIX,cidca.gov.cn,国家国际发展合作署
+DOMAIN-SUFFIX,nhsa.gov.cn,国家医疗保障局
+DOMAIN-SUFFIX,counsellor.gov.cn,国务院参事室
+DOMAIN-SUFFIX,ggj.gov.cn,国家机关事务管理局
+DOMAIN-SUFFIX,cma.gov.cn,中国气象局
+DOMAIN-SUFFIX,cnipa.gov.cn,国家知识产权局
+DOMAIN-SUFFIX,nea.gov.cn,国家能源局
+DOMAIN-SUFFIX,nda.gov.cn,国家数据局
+DOMAIN-SUFFIX,sastind.gov.cn,国家国防科技工业局
+DOMAIN-SUFFIX,nia.gov.cn,国家移民管理局
+DOMAIN-SUFFIX,forestry.gov.cn,国家林业和草原局
+DOMAIN-SUFFIX,nra.gov.cn,国家铁路局
+DOMAIN-SUFFIX,caac.gov.cn,中国民用航空局
+DOMAIN-SUFFIX,spb.gov.cn,国家邮政局
+DOMAIN-SUFFIX,ncha.gov.cn,国家文物局
+DOMAIN-SUFFIX,natcm.gov.cn,国家中医药管理局
+DOMAIN-SUFFIX,ndcpa.gov.cn,国家疾病预防控制局
+DOMAIN-SUFFIX,chinamine-safety.gov.cn,国家矿山安全监察局
+DOMAIN-SUFFIX,119.gov.cn,国家消防救援局
+DOMAIN-SUFFIX,lswz.gov.cn,国家粮食和物资储备局
+DOMAIN-SUFFIX,safe.gov.cn,国家外汇管理局
+
+# 部委管理的国家局 · 议事协调机构
+DOMAIN-SUFFIX,cnca.gov.cn,国家认证认可监督管理委员会
+DOMAIN-SUFFIX,sac.gov.cn,国家标准化管理委员会
+DOMAIN-SUFFIX,nppa.gov.cn,国家新闻出版署
+DOMAIN-SUFFIX,ncac.gov.cn,国家版权局
+DOMAIN-SUFFIX,sara.gov.cn,国家宗教事务局
+DOMAIN-SUFFIX,gqb.gov.cn,国务院侨务办公室
+DOMAIN-SUFFIX,hmo.gov.cn,国务院港澳事务办公室
+DOMAIN-SUFFIX,gwytb.gov.cn,国务院台湾事务办公室
+DOMAIN-SUFFIX,cac.gov.cn,国家互联网信息办公室
+DOMAIN-SUFFIX,nmpa.gov.cn,国家药品监督管理局
+DOMAIN-SUFFIX,cnsa.gov.cn,国家航天局
+DOMAIN-SUFFIX,caea.gov.cn,国家原子能机构
+DOMAIN,nnsa.mee.gov.cn,国家核安全局
+
+# 权力机关 · 监察 · 司法机关
+DOMAIN-SUFFIX,npc.gov.cn,全国人大
+DOMAIN-SUFFIX,cppcc.gov.cn,全国政协
+DOMAIN-SUFFIX,ccdi.gov.cn,中央纪委国家监委
+DOMAIN-SUFFIX,court.gov.cn,最高人民法院
+DOMAIN-SUFFIX,spp.gov.cn,最高人民检察院
+
+# 地方人民政府
+DOMAIN-SUFFIX,beijing.gov.cn,北京市人民政府
+DOMAIN-SUFFIX,shanghai.gov.cn,上海市人民政府
+DOMAIN-SUFFIX,tj.gov.cn,天津市人民政府
+DOMAIN-SUFFIX,cq.gov.cn,重庆市人民政府
+DOMAIN-SUFFIX,gd.gov.cn,广东省人民政府
+DOMAIN-SUFFIX,zj.gov.cn,浙江省人民政府
+DOMAIN-SUFFIX,js.gov.cn,江苏省人民政府
+DOMAIN-SUFFIX,sd.gov.cn,山东省人民政府
+DOMAIN-SUFFIX,sz.gov.cn,深圳市人民政府
+DOMAIN-SUFFIX,hangzhou.gov.cn,杭州市人民政府

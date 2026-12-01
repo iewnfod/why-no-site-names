@@ -1,0 +1,22 @@
+# 外国政府与国际组织
+# Foreign Governments & International Organizations
+# section: 政府 · 机构
+# section: Government · Institutions
+
+# 国际组织
+DOMAIN-SUFFIX,un.org,United Nations
+DOMAIN-SUFFIX,europa.eu,European Union
+DOMAIN-SUFFIX,who.int,World Health Organization
+DOMAIN-SUFFIX,imf.org,International Monetary Fund
+DOMAIN-SUFFIX,worldbank.org,World Bank
+DOMAIN-SUFFIX,wto.org,World Trade Organization
+
+# 外国政府
+DOMAIN-SUFFIX,whitehouse.gov,The White House
+DOMAIN-SUFFIX,usa.gov,USA.gov
+DOMAIN-SUFFIX,gov.uk,GOV.UK
+DOMAIN-SUFFIX,canada.ca,Government of Canada
+DOMAIN-SUFFIX,kantei.go.jp,Prime Minister's Office of Japan
+DOMAIN-SUFFIX,bundesregierung.de,German Federal Government
+DOMAIN-SUFFIX,elysee.fr,Élysée Palace
+DOMAIN-SUFFIX,government.ru,Government of Russia
