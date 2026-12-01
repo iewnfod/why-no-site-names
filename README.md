@@ -85,6 +85,17 @@ function siteName(hostname) {
 
 `optional/gray-software.txt` lists cracked-software / piracy / drive-by-download sites. It is **excluded from the default build**, from the `dist` branch and from releases; it only appears in `dist-all` (`pnpm build:all`). Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping it.
 
+## Ranking-driven bulk updates
+
+Instead of adding universities from memory one by one, [tools/fetch-universities.ts](./tools/fetch-universities.ts) builds candidate rules from authoritative sources: ShanghaiRanking's BCUR (软科中国大学排名) and ARWU (世界大学学术排名) provide the school lists and ranks, Wikipedia / Wikidata provide the official websites, and every candidate domain is then verified with DNS + HTTPS + `<title>` checks. It only ever *outputs* candidates and an evidence table — nothing is written into `sources/` automatically.
+
+```bash
+# Wikidata needs a proxy on some networks — run the lookup stage through it:
+proxychains -q node tools/fetch-universities.ts --cn 120 --world 100 --stage sparql --cache /tmp/opencode/wd.json
+# verification runs direct:
+node tools/fetch-universities.ts --cn 120 --world 100 --stage verify --cache /tmp/opencode/wd.json
+```
+
 ## Contributing
 
 We are welcome everybody to add even only their own websites into this list by opening a [pull-request](https://github.com/iewnfod/why-no-site-names/pulls).
@@ -98,6 +109,6 @@ And we want you to provide local names for local sites and English names for int
 ## License
 
 - **Data** (`sources/`, `optional/`, and the published builds on `dist` / `dist-all`): [CC BY 4.0](LICENSE-DATA)
-- **Code** (`build.ts`, CI): [MIT](LICENSE)
+- **Code** (`build.ts`, `tools/`, CI): [MIT](LICENSE)
 
 All trademarks belong to their respective owners; this project is not affiliated with any of the listed names and websites.

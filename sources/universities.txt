@@ -43,3 +43,36 @@ DOMAIN-SUFFIX,u-tokyo.ac.jp,东京大学
 DOMAIN-SUFFIX,kyoto-u.ac.jp,京都大学
 DOMAIN-SUFFIX,nus.edu.sg,新加坡国立大学
 DOMAIN-SUFFIX,ntu.edu.sg,南洋理工大学
+DOMAIN-SUFFIX,au.dk,Aarhus University
+DOMAIN-SUFFIX,ugent.be,Ghent University
+DOMAIN-SUFFIX,uni-heidelberg.de,Heidelberg University
+DOMAIN-SUFFIX,imperial.ac.uk,Imperial College London
+DOMAIN-SUFFIX,ki.se,Karolinska Institutet
+DOMAIN-SUFFIX,kcl.ac.uk,King's College London
+DOMAIN-SUFFIX,lmu.de,LMU Munich
+DOMAIN-SUFFIX,mcgill.ca,McGill University
+DOMAIN-SUFFIX,monash.edu,Monash University
+DOMAIN-SUFFIX,universite-paris-saclay.fr,Paris-Saclay University
+DOMAIN-SUFFIX,sorbonne-universite.fr,Sorbonne University
+DOMAIN-SUFFIX,manchester.ac.uk,The University of Manchester
+DOMAIN-SUFFIX,unc.edu,UNC Chapel Hill
+DOMAIN-SUFFIX,unibas.ch,University of Basel
+DOMAIN-SUFFIX,uni-bonn.de,University of Bonn
+DOMAIN-SUFFIX,bristol.ac.uk,University of Bristol
+DOMAIN-SUFFIX,ubc.ca,University of British Columbia
+DOMAIN-SUFFIX,universityofcalifornia.edu,University of California
+DOMAIN-SUFFIX,colorado.edu,University of Colorado Boulder
+DOMAIN-SUFFIX,ku.dk,University of Copenhagen
+DOMAIN-SUFFIX,unige.ch,University of Geneva
+DOMAIN-SUFFIX,rug.nl,University of Groningen
+DOMAIN-SUFFIX,uio.no,University of Oslo
+DOMAIN-SUFFIX,usc.edu,University of Southern California
+DOMAIN-SUFFIX,sydney.edu.au,University of Sydney
+DOMAIN-SUFFIX,utoronto.ca,University of Toronto
+DOMAIN-SUFFIX,wisc.edu,University of Wisconsin-Madison
+DOMAIN-SUFFIX,uzh.ch,University of Zurich
+DOMAIN-SUFFIX,psl.eu,Université PSL
+DOMAIN-SUFFIX,uu.se,Uppsala University
+DOMAIN-SUFFIX,uu.nl,Utrecht University
+DOMAIN-SUFFIX,vanderbilt.edu,Vanderbilt University
+DOMAIN-SUFFIX,washu.edu,Washington University in St. Louis
