@@ -55,8 +55,8 @@ DOMAIN-SUFFIX,biligame.com,哔哩哔哩游戏
 DOMAIN-SUFFIX,neteasegames.com,NetEase Games
 DOMAIN-SUFFIX,wanmei.com,完美世界
 DOMAIN-SUFFIX,changyou.com,畅游
-DOMAIN-SUFFIX,taptap.io,TapTap 国际版
-DOMAIN-SUFFIX,tap.io,TapTap 国际版
+DOMAIN-SUFFIX,taptap.io,TapTap
+DOMAIN-SUFFIX,tap.io,TapTap
 
 # 国际厂商
 DOMAIN-SUFFIX,rockstargames.com,Rockstar Games
