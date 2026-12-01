@@ -1,0 +1,93 @@
+# 游戏公司与作品官网
+# Game Companies & Official Game Sites
+# section: 游戏 · 桌游
+# section: Games · Tabletop
+
+# 米哈游 / HoYoverse
+DOMAIN-SUFFIX,mihoyo.com,米哈游
+DOMAIN-SUFFIX,hoyoverse.com,HoYoverse
+DOMAIN-SUFFIX,miyoushe.com,米游社
+DOMAIN-SUFFIX,hoyolab.com,HoYoLAB
+DOMAIN,bbs.mihoyo.com,米游社
+DOMAIN-SUFFIX,bh3.com,崩坏3
+DOMAIN,bh3.mihoyo.com,崩坏3
+DOMAIN-SUFFIX,yuanshen.com,原神
+DOMAIN,ys.mihoyo.com,原神
+DOMAIN-SUFFIX,benghuai.com,崩坏学园2
+DOMAIN,sr.mihoyo.com,崩坏：星穹铁道
+DOMAIN,zzz.mihoyo.com,绝区零
+DOMAIN,planet.mihoyo.com,星布谷地
+DOMAIN,genshin.hoyoverse.com,Genshin Impact
+DOMAIN,hsr.hoyoverse.com,Honkai: Star Rail
+DOMAIN,zenless.hoyoverse.com,Zenless Zone Zero
+DOMAIN,honkaiimpact3.hoyoverse.com,Honkai Impact 3
+DOMAIN,planet.hoyoverse.com,Petit Planet
+
+# 库洛游戏
+DOMAIN-SUFFIX,kurogames.com,库洛游戏
+DOMAIN-SUFFIX,kurogames.net,库洛游戏
+DOMAIN-SUFFIX,kurogame.net,库洛游戏
+DOMAIN-SUFFIX,kurogames-global.com,库洛游戏
+DOMAIN-SUFFIX,kurobbs.com,库街区
+DOMAIN,mc.kurogames.com,鸣潮
+DOMAIN,wutheringwaves.kurogames.com,Wuthering Waves
+DOMAIN,pns.kurogames.com,战双帕弥什
+DOMAIN,pgr.kurogames.com,战双帕弥什
+DOMAIN,pgr.kurogame.net,Punishing: Gray Raven
+
+# 叠纸游戏
+DOMAIN-SUFFIX,papegames.com,叠纸游戏
+DOMAIN-SUFFIX,papegames.cn,叠纸游戏
+DOMAIN,deepspace.papegames.com,恋与深空
+DOMAIN-SUFFIX,nuanpaper.com,无限暖暖
+
+# 鹰角网络
+DOMAIN-SUFFIX,hypergryph.com,鹰角网络
+DOMAIN,ak.hypergryph.com,明日方舟
+DOMAIN,endfield.hypergryph.com,明日方舟：终末地
+DOMAIN-SUFFIX,arknights.global,Arknights
+DOMAIN-SUFFIX,gryphline.com,GRYPHLINE
+
+# 其他国内厂商
+DOMAIN-SUFFIX,lilith.com,莉莉丝游戏
+DOMAIN-SUFFIX,sunborngame.com,散爆网络
+DOMAIN-SUFFIX,biligame.com,哔哩哔哩游戏
+DOMAIN-SUFFIX,neteasegames.com,NetEase Games
+DOMAIN-SUFFIX,wanmei.com,完美世界
+DOMAIN-SUFFIX,changyou.com,畅游
+DOMAIN-SUFFIX,taptap.io,TapTap 国际版
+DOMAIN-SUFFIX,tap.io,TapTap 国际版
+
+# 国际厂商
+DOMAIN-SUFFIX,rockstargames.com,Rockstar Games
+DOMAIN-SUFFIX,cdprojektred.com,CD PROJEKT RED
+DOMAIN-SUFFIX,cdprojekt.com,CD PROJEKT
+DOMAIN-SUFFIX,cyberpunk.net,Cyberpunk 2077
+DOMAIN-SUFFIX,2k.com,2K
+DOMAIN-SUFFIX,blizzard.com,Blizzard Entertainment
+DOMAIN-SUFFIX,battle.net,Battle.net
+DOMAIN-SUFFIX,activision.com,Activision
+DOMAIN-SUFFIX,bethesda.net,Bethesda
+DOMAIN-SUFFIX,riotgames.com,Riot Games
+DOMAIN-SUFFIX,leagueoflegends.com,League of Legends
+DOMAIN-SUFFIX,valvesoftware.com,Valve
+DOMAIN-SUFFIX,fortnite.com,Fortnite
+DOMAIN-SUFFIX,ubisoft.com,Ubisoft
+DOMAIN-SUFFIX,ea.com,EA
+DOMAIN-SUFFIX,supercell.com,Supercell
+DOMAIN-SUFFIX,nintendo.com,Nintendo
+DOMAIN-SUFFIX,nintendo.co.jp,任天堂
+DOMAIN-SUFFIX,playstation.com,PlayStation
+DOMAIN-SUFFIX,xbox.com,Xbox
+DOMAIN-SUFFIX,sega.com,SEGA
+DOMAIN-SUFFIX,sega.co.jp,世嘉
+DOMAIN-SUFFIX,bandainamcoent.co.jp,万代南梦宫娱乐
+DOMAIN-SUFFIX,bandainamcoent.com,Bandai Namco Entertainment
+DOMAIN-SUFFIX,konami.com,KONAMI
+DOMAIN-SUFFIX,koeitecmo.co.jp,光荣特库摩
+DOMAIN-SUFFIX,square-enix.com,SQUARE ENIX
+DOMAIN-SUFFIX,capcom.com,Capcom
+DOMAIN-SUFFIX,fromsoftware.jp,FromSoftware
+DOMAIN-SUFFIX,larian.com,Larian Studios
+DOMAIN-SUFFIX,paradoxinteractive.com,Paradox Interactive
+DOMAIN-SUFFIX,garena.com,Garena
