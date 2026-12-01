@@ -8,3 +8,17 @@ DOMAIN-SUFFIX,xinhuanet.com,新华网
 DOMAIN-SUFFIX,thepaper.cn,澎湃新闻
 DOMAIN-SUFFIX,chinanews.com.cn,中国新闻网
 DOMAIN-SUFFIX,china.com.cn,中国网
+DOMAIN-SUFFIX,sohu.com,搜狐
+DOMAIN-SUFFIX,sina.com.cn,新浪网
+DOMAIN-SUFFIX,ifeng.com,凤凰网
+DOMAIN-SUFFIX,huanqiu.com,环球网
+DOMAIN-SUFFIX,guancha.cn,观察者网
+DOMAIN-SUFFIX,jiemian.com,界面新闻
+DOMAIN-SUFFIX,caixin.com,财新网
+DOMAIN-SUFFIX,yicai.com,第一财经
+DOMAIN-SUFFIX,21jingji.com,21经济网
+DOMAIN-SUFFIX,gmw.cn,光明网
+DOMAIN-SUFFIX,chinadaily.com.cn,中国日报
+DOMAIN-SUFFIX,cankaoxiaoxi.com,参考消息
+DOMAIN-SUFFIX,infzm.com,南方周末
+DOMAIN-SUFFIX,eeo.com.cn,经济观察网

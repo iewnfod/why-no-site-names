@@ -1,0 +1,32 @@
+# 国际新闻媒体
+# International News Media
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,usnews.com,U.S. News
+DOMAIN-SUFFIX,nytimes.com,The New York Times
+DOMAIN-SUFFIX,washingtonpost.com,The Washington Post
+DOMAIN-SUFFIX,wsj.com,The Wall Street Journal
+DOMAIN-SUFFIX,ft.com,Financial Times
+DOMAIN-SUFFIX,economist.com,The Economist
+DOMAIN-SUFFIX,theguardian.com,The Guardian
+DOMAIN-SUFFIX,bbc.com,BBC
+DOMAIN-SUFFIX,bbc.co.uk,BBC
+DOMAIN-SUFFIX,reuters.com,Reuters
+DOMAIN-SUFFIX,apnews.com,AP News
+DOMAIN-SUFFIX,bloomberg.com,Bloomberg
+DOMAIN-SUFFIX,cnn.com,CNN
+DOMAIN-SUFFIX,aljazeera.com,Al Jazeera
+DOMAIN-SUFFIX,time.com,TIME
+DOMAIN-SUFFIX,newsweek.com,Newsweek
+DOMAIN-SUFFIX,usatoday.com,USA Today
+DOMAIN-SUFFIX,nbcnews.com,NBC News
+DOMAIN-SUFFIX,cbsnews.com,CBS News
+DOMAIN-SUFFIX,foxnews.com,Fox News
+DOMAIN-SUFFIX,spiegel.de,DER SPIEGEL
+DOMAIN-SUFFIX,lemonde.fr,Le Monde
+DOMAIN-SUFFIX,nhk.or.jp,NHK
+DOMAIN-SUFFIX,asahi.com,朝日新闻
+DOMAIN-SUFFIX,nikkei.com,日本经济新闻
+DOMAIN-SUFFIX,scmp.com,南华早报
+DOMAIN-SUFFIX,zaobao.com.sg,联合早报
