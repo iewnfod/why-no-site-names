@@ -4,6 +4,7 @@
 # section: Development · Technology
 
 DOMAIN-SUFFIX,archlinux.org,Arch Linux
+DOMAIN,wiki.archlinux.org,ArchWiki
 DOMAIN-SUFFIX,debian.org,Debian
 DOMAIN-SUFFIX,ubuntu.com,Ubuntu
 DOMAIN-SUFFIX,redhat.com,Red Hat
