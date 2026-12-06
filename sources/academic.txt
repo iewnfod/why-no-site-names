@@ -22,3 +22,10 @@ DOMAIN-SUFFIX,cnki.net,中国知网
 DOMAIN-SUFFIX,wanfangdata.com.cn,万方数据
 DOMAIN-SUFFIX,cqvip.com,维普
 DOMAIN-SUFFIX,zdic.net,汉典
+
+# Cambridge University Press & Assessment
+DOMAIN-SUFFIX,cambridge.org,Cambridge University Press & Assessment
+DOMAIN-SUFFIX,dictionary.cambridge.org,Cambridge Dictionary
+DOMAIN-SUFFIX,cambridgeone.org,Cambridge One
+DOMAIN-SUFFIX,cambridgeenglish.org,Cambridge English
+DOMAIN-SUFFIX,cambridgeinternational.org,Cambridge International Education
