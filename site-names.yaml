@@ -1,0 +1,1098 @@
+%YAML 1.2
+---
+meta:
+  name: "site-name-rules"
+  version: "0.1.0"
+  license: "CC-BY-4.0"
+  includes_optional: true
+  count: 1089
+rules:
+  - { type: "DOMAIN", pattern: "bbs.mihoyo.com", name: "米游社", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "bh3.mihoyo.com", name: "崩坏3", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "ys.mihoyo.com", name: "原神", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "sr.mihoyo.com", name: "崩坏：星穹铁道", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "zzz.mihoyo.com", name: "绝区零", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "planet.mihoyo.com", name: "星布谷地", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "genshin.hoyoverse.com", name: "Genshin Impact", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "hsr.hoyoverse.com", name: "Honkai: Star Rail", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "zenless.hoyoverse.com", name: "Zenless Zone Zero", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "honkaiimpact3.hoyoverse.com", name: "Honkai Impact 3", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "planet.hoyoverse.com", name: "Petit Planet", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "mc.kurogames.com", name: "鸣潮", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "wutheringwaves.kurogames.com", name: "Wuthering Waves", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "pns.kurogames.com", name: "战双帕弥什", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "pgr.kurogames.com", name: "战双帕弥什", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "pgr.kurogame.net", name: "Punishing: Gray Raven", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "deepspace.papegames.com", name: "恋与深空", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "ak.hypergryph.com", name: "明日方舟", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "endfield.hypergryph.com", name: "明日方舟：终末地", category: "game-companies" }
+  - { type: "DOMAIN", pattern: "www.gov.cn", name: "中国政府网", category: "gov-cn" }
+  - { type: "DOMAIN", pattern: "nnsa.mee.gov.cn", name: "国家核安全局", category: "gov-cn" }
+  - { type: "DOMAIN", pattern: "wiki.archlinux.org", name: "ArchWiki", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.tuna.tsinghua.edu.cn", name: "清华大学开源软件镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cambridgeinternational.org", name: "Cambridge International Education", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hacker-news.firebaseio.com", name: "Hacker News", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.csclub.uwaterloo.ca", name: "University of Waterloo CS Club", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "forgottenrealms.fandom.com", name: "Forgotten Realms Wiki", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "universite-paris-saclay.fr", name: "Paris-Saclay University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "universityofcalifornia.edu", name: "University of California", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "flask.palletsprojects.com", name: "Flask", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.sjtug.sjtu.edu.cn", name: "上海交通大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.math.princeton.edu", name: "Princeton University Math", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cosmos.cites.illinois.edu", name: "UIUC", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dictionary.cambridge.org", name: "Cambridge Dictionary", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chinamine-safety.gov.cn", name: "国家矿山安全监察局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.edge.kernel.org", name: "kernel.org 边缘镜像", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.huaweicloud.com", name: "华为云镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.cpsc.ucalgary.ca", name: "University of Calgary", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "paradoxinteractive.com", name: "Paradox Interactive", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.cc.columbia.edu", name: "Columbia University", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "archive.linux.duke.edu", name: "Duke University", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tabletopplayground.com", name: "Tabletop Playground", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sorbonne-universite.fr", name: "Sorbonne University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "artificialanalysis.ai", name: "Artificial Analysis", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "copilot.microsoft.com", name: "Microsoft Copilot", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "githubusercontent.com", name: "GitHub", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "developer.mozilla.org", name: "MDN Web Docs", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.cernet.edu.cn", name: "教育网联合镜像站", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cloudflaremirrors.com", name: "Cloudflare Mirrors", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wizardsofthecoast.com", name: "Wizards of the Coast", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tabletopsimulator.com", name: "Tabletop Simulator", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cambridgeenglish.org", name: "Cambridge English", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "developer.huawei.com", name: "华为开发者", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "news.ycombinator.com", name: "Hacker News", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kurogames-global.com", name: "库洛游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bandainamcoent.co.jp", name: "万代南梦宫娱乐", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "smashingmagazine.com", name: "Smashing Magazine", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ieeexplore.ieee.org", name: "IEEE Xplore", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "semanticscholar.org", name: "Semantic Scholar", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "connectedpapers.com", name: "Connected Papers", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hunyuan.tencent.com", name: "腾讯混元", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yuanbao.tencent.com", name: "腾讯元宝", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aistudio.google.com", name: "Google AI Studio", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "learn.microsoft.com", name: "Microsoft Learn", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "developer.apple.com", name: "Apple Developer", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "leagueoflegends.com", name: "League of Legends", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hmcl.huangyuhui.net", name: "HMCL", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "velocitypowered.com", name: "Velocity", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.ustc.edu.cn", name: "中国科学技术大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.bfsu.edu.cn", name: "北京外国语大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xjtu.edu.cn", name: "西安交通大学软件镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.hust.edu.cn", name: "华中科技大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.bupt.edu.cn", name: "北京邮电大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "www.club.cc.cmu.edu", name: "Carnegie Mellon University", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.nara.wide.ad.jp", name: "Nara Institute of Science and Technology", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tablesgenerator.com", name: "TablesGenerator", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shanghaitech.edu.cn", name: "上海科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scholar.google.com", name: "Google Scholar", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wanfangdata.com.cn", name: "万方数据", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "qianwen.aliyun.com", name: "通义千问", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "apps.microsoft.com", name: "Microsoft Store", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vuepress.vuejs.org", name: "VuePress", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "typescriptlang.org", name: "TypeScript", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bandainamcoent.com", name: "Bandai Namco Entertainment", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "steamcommunity.com", name: "Steam 社区", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "greenmangaming.com", name: "GreenManGaming", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bundesregierung.de", name: "German Federal Government", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tutorialspoint.com", name: "TutorialsPoint", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "theodinproject.com", name: "The Odin Project", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "feed-the-beast.com", name: "Feed The Beast", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minecraftforge.net", name: "Minecraft Forge", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.sjtu.edu.cn", name: "上海交通大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.nju.edu.cn", name: "南京大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.zju.edu.cn", name: "浙江大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.pku.edu.cn", name: "北京大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.cqu.edu.cn", name: "重庆大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.sdu.edu.cn", name: "山东大学镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.hit.edu.cn", name: "哈尔滨工业大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.jlu.edu.cn", name: "吉林大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.iscas.ac.cn", name: "中科院软件所镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.kernel.org", name: "kernel.org 镜像", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.aliyun.com", name: "阿里云镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.osuosl.org", name: "Oregon State University OSL", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.transip.net", name: "TransIP", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.previder.nl", name: "Previder", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "washingtonpost.com", name: "The Washington Post", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "epochconverter.com", name: "Epoch Converter", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "worldtimebuddy.com", name: "World Time Buddy", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "haveibeenpwned.com", name: "Have I Been Pwned", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "goddessfantasy.net", name: "纯美苹果园", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fantasygrounds.com", name: "Fantasy Grounds", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "boardgamearena.com", name: "Board Game Arena", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "link.springer.com", name: "Springer Link", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tongyi.aliyun.com", name: "通义千问", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gemini.google.com", name: "Google Gemini", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cloud.tencent.com", name: "腾讯云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chinadaily.com.cn", name: "中国日报", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stackoverflow.com", name: "Stack Overflow", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stackexchange.com", name: "Stack Exchange", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rockstargames.com", name: "Rockstar Games", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "valvesoftware.com", name: "Valve", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "howlongtobeat.com", name: "HowLongToBeat", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "counsellor.gov.cn", name: "国务院参事室", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "time.geekbang.org", name: "极客时间", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "geeksforgeeks.org", name: "GeeksforGeeks", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "djangoproject.com", name: "Django", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "prismlauncher.org", name: "Prism Launcher", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spongepowered.org", name: "Sponge", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.lzu.edu.cn", name: "兰州大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.bit.edu.cn", name: "北京理工大学开源镜像站", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "linuxsoft.cern.ch", name: "CERN", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.leg.uct.ac.za", name: "University of Cape Town", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "opensubtitles.org", name: "OpenSubtitles", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uuidgenerator.net", name: "UUID Generator", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jsonformatter.org", name: "JSON Formatter", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pagespeed.web.dev", name: "PageSpeed Insights", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dnd5e.wikidot.com", name: "D&D 5e Wiki", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "boardgamegeek.com", name: "BoardGameGeek", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uni-heidelberg.de", name: "Heidelberg University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "music.youtube.com", name: "YouTube Music", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "researchgate.net", name: "ResearchGate", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cambridgeone.org", name: "Cambridge One", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "swe-marathon.org", name: "SWE-Marathon", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "simple-bench.com", name: "SimpleBench", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xinghuo.xfyun.cn", name: "讯飞星火", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chinanews.com.cn", name: "中国新闻网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cankaoxiaoxi.com", name: "参考消息", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mp.weixin.qq.com", name: "微信公众平台", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "msdn.itellyou.cn", name: "MSDN 我告诉你", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "next.itellyou.cn", name: "Next 我告诉你", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "segmentfault.com", name: "SegmentFault", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "element-plus.org", name: "Element Plus", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "storybook.js.org", name: "Storybook", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "arknights.global", name: "Arknights", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "neteasegames.com", name: "NetEase Games", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cdprojektred.com", name: "CD PROJEKT RED", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unrealengine.com", name: "Unreal Engine", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "humblebundle.com", name: "Humble Bundle", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "freecodecamp.org", name: "freeCodeCamp", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scikit-learn.org", name: "scikit-learn", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.yandex.ru", name: "Yandex Mirror", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.ufs.ac.za", name: "University of the Free State", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "projecteuler.net", name: "Project Euler", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "adventofcode.com", name: "Advent of Code", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "docs.searxng.org", name: "SearXNG Docs", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "base64decode.org", name: "Base64 Decode", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codebeautify.org", name: "Code Beautify", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wolframalpha.com", name: "WolframAlpha", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "validator.w3.org", name: "W3C Validator", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "drivethrurpg.com", name: "DriveThruRPG", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "criticalrole.com", name: "Critical Role", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hkuportal.hku.hk", name: "HKU Portal", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "northwestern.edu", name: "Northwestern University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "manchester.ac.uk", name: "The University of Manchester", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "steampowered.com", name: "Steam", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yiyan.baidu.com", name: "文心助手", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lingyiwanwu.com", name: "零一万物", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "siliconflow.com", name: "SiliconFlow", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sillytavern.app", name: "SillyTavern", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "play.google.com", name: "Google Play", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zen-browser.app", name: "Zen Browser", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "huaweicloud.com", name: "华为云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cloud.baidu.com", name: "百度智能云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xiaohongshu.com", name: "小红书", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "open-douyin.com", name: "抖音开放平台", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tieba.baidu.com", name: "百度贴吧", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pconline.com.cn", name: "太平洋电脑网", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "serverfault.com", name: "Server Fault", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "archlinuxcn.org", name: "Arch Linux CN", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sourceforge.net", name: "SourceForge", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tailwindcss.com", name: "Tailwind CSS", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sunborngame.com", name: "散爆网络", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "playstation.com", name: "PlayStation", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "koeitecmo.co.jp", name: "光荣特库摩", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "square-enix.com", name: "SQUARE ENIX", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fromsoftware.jp", name: "FromSoftware", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "godotengine.org", name: "Godot", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "thunderstore.io", name: "Thunderstore", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chinatax.gov.cn", name: "国家税务总局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "forestry.gov.cn", name: "国家林业和草原局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shanghai.gov.cn", name: "上海市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hangzhou.gov.cn", name: "杭州市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "docs.python.org", name: "Python Docs", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "w3school.com.cn", name: "W3School 中文", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "liaoxuefeng.com", name: "廖雪峰的官方网站", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "khanacademy.org", name: "Khan Academy", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pluralsight.com", name: "Pluralsight", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rubyonrails.org", name: "Ruby on Rails", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "technicpack.net", name: "Technic", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xtom.hk", name: "xTom", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xtom.de", name: "xTom", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xtom.ee", name: "xTom", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xtom.sg", name: "xTom", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.xtom.au", name: "xTom", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirrors.mit.edu", name: "MIT SIPB Mirrors", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.accum.se", name: "Academic Computer Club - Umeå University", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.jaist.ac.jp", name: "JAIST", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "theguardian.com", name: "The Guardian", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hackerearth.com", name: "HackerEarth", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "diffchecker.com", name: "Diffchecker", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rapidtables.com", name: "RapidTables", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "webpagetest.org", name: "WebPageTest", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wiki.cnmods.org", name: "魔都Wiki", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kickstarter.com", name: "Kickstarter", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tsinghua.edu.cn", name: "清华大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jiangnan.edu.cn", name: "江南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "britannica.com", name: "Britannica", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "volcengine.com", name: "火山引擎", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "siliconflow.cn", name: "硅基流动", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "huggingface.co", name: "Hugging Face", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "midjourney.com", name: "Midjourney", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cloudflare.com", name: "Cloudflare", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aliexpress.com", name: "速卖通", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sports.163.com", name: "网易体育", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "postgresql.org", name: "PostgreSQL", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "openharmony.cn", name: "OpenHarmony", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "playwright.dev", name: "Playwright", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hypergryph.com", name: "鹰角网络", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "activision.com", name: "Activision", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nintendo.co.jp", name: "任天堂", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gamebanana.com", name: "GameBanana", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "curseforge.com", name: "CurseForge", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "customs.gov.cn", name: "海关总署", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sastind.gov.cn", name: "国家国防科技工业局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "beijing.gov.cn", name: "北京市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "whitehouse.gov", name: "The White House", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "icourse163.org", name: "中国大学MOOC", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codecademy.com", name: "Codecademy", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "css-tricks.com", name: "CSS-Tricks", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tensorflow.org", name: "TensorFlow", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minecraft.wiki", name: "Minecraft Wiki", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gdlauncher.com", name: "GDLauncher", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "atlauncher.com", name: "ATLauncher", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mcsmanager.com", name: "MCSManager", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.osuosl.org", name: "Oregon State University OSL", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.acc.umu.se", name: "Academic Computer Club - Umeå University", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codeforces.com", name: "Codeforces", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hackerrank.com", name: "HackerRank", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "readthedocs.io", name: "Read the Docs", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "duckduckgo.com", name: "DuckDuckGo", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moegirl.org.cn", name: "萌娘百科", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gchq.github.io", name: "CyberChef", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "excalidraw.com", name: "Excalidraw", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dnschecker.org", name: "DNSChecker", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "whatsmydns.com", name: "WhatsMyDNS", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "virustotal.com", name: "VirusTotal", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "foundryvtt.com", name: "Foundry VTT", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "alchemyrpg.com", name: "Alchemy RPG", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "swordworld.com", name: "Sword World(ソード・ワールド)", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sustech.edu.cn", name: "南方科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hainanu.edu.cn", name: "海南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "washington.edu", name: "University of Washington", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rwth-aachen.de", name: "亚琛工业大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "imperial.ac.uk", name: "Imperial College London", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vanderbilt.edu", name: "Vanderbilt University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xiaobaipan.com", name: "小白盘", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cambridge.org", name: "Cambridge University Press & Assessment", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sensetime.com", name: "商汤科技", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "anthropic.com", name: "Anthropic", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "perplexity.ai", name: "Perplexity", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "replicate.com", name: "Replicate", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "openrouter.ai", name: "OpenRouter", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "deepinfra.com", name: "DeepInfra", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "elevenlabs.io", name: "ElevenLabs", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "microsoft.com", name: "Microsoft", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wordpress.com", name: "WordPress", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wordpress.org", name: "WordPress", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "librewolf.net", name: "LibreWolf", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "servarica.com", name: "Servarica", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tailscale.com", name: "Tailscale", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "people.com.cn", name: "人民网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xinhuanet.com", name: "新华网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pinduoduo.com", name: "拼多多", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "weixin.qq.com", name: "微信", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "email.163.com", name: "网易邮箱", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "music.163.com", name: "网易云音乐", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnbeta.com.tw", name: "cnBeta", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pan.baidu.com", name: "百度网盘", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yangshipin.cn", name: "央视频", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "miguvideo.com", name: "咪咕视频", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "superuser.com", name: "Super User", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "launchpad.net", name: "Launchpad", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vitepress.dev", name: "VitePress", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "docusaurus.io", name: "Docusaurus", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hoyoverse.com", name: "HoYoverse", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kurogames.com", name: "库洛游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kurogames.net", name: "库洛游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "papegames.com", name: "叠纸游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nuanpaper.com", name: "无限暖暖", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gryphline.com", name: "GRYPHLINE", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cdprojekt.com", name: "CD PROJEKT", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cyberpunk.net", name: "Cyberpunk 2077", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "riotgames.com", name: "Riot Games", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "supercell.com", name: "Supercell", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "indienova.com", name: "indienova", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nexusmods.com", name: "Nexus Mods", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fanatical.com", name: "Fanatical", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "indiegala.com", name: "IndieGala", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mohrss.gov.cn", name: "人力资源和社会保障部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mohurd.gov.cn", name: "住房和城乡建设部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mofcom.gov.cn", name: "商务部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "worldbank.org", name: "World Bank", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "government.ru", name: "Government of Russia", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rust-lang.org", name: "Rust", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "study.163.com", name: "网易云课堂", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "baicizhan.com", name: "百词斩", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "w3schools.com", name: "W3Schools", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "brilliant.org", name: "Brilliant", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minecraft.net", name: "Minecraft 官网", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "neoforged.net", name: "NeoForge", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mirror.slu.cz", name: "Silesian University in Opava", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "economist.com", name: "The Economist", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bloomberg.com", name: "Bloomberg", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aljazeera.com", name: "Al Jazeera", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zaobao.com.sg", name: "联合早报", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "joplinapp.org", name: "Joplin", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "archlinux.org", name: "Arch Linux", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wikipedia.org", name: "维基百科", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wikimedia.org", name: "Wikimedia", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "instagram.com", name: "Instagram", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "iplaysoft.com", name: "异次元软件世界", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "carbon.now.sh", name: "Carbon", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "speedtest.net", name: "Speedtest", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mxtoolbox.com", name: "MXToolbox", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dndbeyond.com", name: "D&D Beyond", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "donjon.bin.sh", name: "donjon RPG Tools", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "demiplane.com", name: "Demiplane", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "owlbear.rodeo", name: "Owlbear Rodeo", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gamefound.com", name: "Gamefound", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xidian.edu.cn", name: "西安电子科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tongji.edu.cn", name: "同济大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nankai.edu.cn", name: "南开大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njtech.edu.cn", name: "南京工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nwsuaf.edu.cn", name: "西北农林科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moodle.hku.hk", name: "HKU Moodle", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "princeton.edu", name: "Princeton University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "u-tokyo.ac.jp", name: "东京大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kyoto-u.ac.jp", name: "京都大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bristol.ac.uk", name: "University of Bristol", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sydney.edu.au", name: "University of Sydney", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "epicgames.com", name: "Epic Games", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "academia.edu", name: "Academia.edu", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mendeley.com", name: "Mendeley", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "livebench.ai", name: "LiveBench", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "swebench.com", name: "SWE-bench", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "arcprize.org", name: "ARC Prize", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "matharena.ai", name: "MathArena", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "deepseek.com", name: "DeepSeek", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minimaxi.com", name: "MiniMax", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "deepmind.com", name: "Google DeepMind", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "character.ai", name: "Character.AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fireworks.ai", name: "Fireworks AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sambanova.ai", name: "SambaNova", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stability.ai", name: "Stability AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "runwayml.com", name: "Runway", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "windsurf.com", name: "Windsurf(现为 Devin)", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uptodown.com", name: "Uptodown", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jekyllrb.com", name: "Jekyll", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "waterfox.net", name: "Waterfox", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aliyuncs.com", name: "阿里云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zerotier.com", name: "ZeroTier", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unionpay.com", name: "银联", category: "cn-finance" }
+  - { type: "DOMAIN-SUFFIX", pattern: "china.com.cn", name: "中国网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "21jingji.com", name: "21经济网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "2.taobao.com", name: "闲鱼", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dianping.com", name: "大众点评", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bilibili.com", name: "哔哩哔哩", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kuaishou.com", name: "快手", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mail.163.com", name: "163邮箱", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "news.163.com", name: "网易新闻", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "game.163.com", name: "网易游戏", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "geekpark.net", name: "极客公园", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chiphell.com", name: "Chiphell(CHH)", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ximalaya.com", name: "喜马拉雅", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codeberg.org", name: "Codeberg", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "radix-ui.com", name: "Radix UI", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gatsbyjs.com", name: "Gatsby", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "miyoushe.com", name: "米游社", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yuanshen.com", name: "原神", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "benghuai.com", name: "崩坏学园2", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kurogame.net", name: "库洛游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "papegames.cn", name: "叠纸游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "biligame.com", name: "哔哩哔哩游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "changyou.com", name: "畅游", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "blizzard.com", name: "Blizzard Entertainment", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bethesda.net", name: "Bethesda", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fortnite.com", name: "Fortnite", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nintendo.com", name: "Nintendo", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xiaoheihe.cn", name: "小黑盒", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "steamdb.info", name: "SteamDB", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gamersky.com", name: "游民星空", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gamespot.com", name: "GameSpot", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "speedrun.com", name: "speedrun.com", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fmprc.gov.cn", name: "外交部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "audit.gov.cn", name: "审计署", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sasac.gov.cn", name: "国务院国有资产监督管理委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sport.gov.cn", name: "国家体育总局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stats.gov.cn", name: "国家统计局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cidca.gov.cn", name: "国家国际发展合作署", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnipa.gov.cn", name: "国家知识产权局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "natcm.gov.cn", name: "国家中医药管理局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ndcpa.gov.cn", name: "国家疾病预防控制局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gwytb.gov.cn", name: "国务院台湾事务办公室", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cppcc.gov.cn", name: "全国政协", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "court.gov.cn", name: "最高人民法院", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kantei.go.jp", name: "Prime Minister's Office of Japan", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xuetangx.com", name: "学堂在线", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "coursera.org", name: "Coursera", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "duolingo.com", name: "Duolingo", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "baeldung.com", name: "Baeldung", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "modrinth.com", name: "Modrinth", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pcl2.aoe.top", name: "Plain Craft Launcher 2", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spigotmc.org", name: "SpigotMC", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fabricmc.net", name: "Fabric", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "purpurmc.org", name: "Purpur", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.agdsn.de", name: "TU Dresden (AG DSN)", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "newsweek.com", name: "Newsweek", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usatoday.com", name: "USA Today", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dingtalk.com", name: "钉钉", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "luogu.com.cn", name: "洛谷", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "leetcode.com", name: "LeetCode", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nowcoder.com", name: "牛客网", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codechef.com", name: "CodeChef", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codewars.com", name: "Codewars", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "exercism.org", name: "Exercism", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "facebook.com", name: "Facebook", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "linkedin.com", name: "LinkedIn", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "telegram.org", name: "Telegram", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bbs.kafan.cn", name: "卡饭论坛", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jsonlint.com", name: "JSONLint", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "regex101.com", name: "regex101", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "crontab.guru", name: "Crontab.guru", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "convertio.co", name: "Convertio", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ilovepdf.com", name: "iLovePDF", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "iloveimg.com", name: "iLoveIMG", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "smallpdf.com", name: "Smallpdf", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "photopea.com", name: "Photopea", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "diagrams.net", name: "diagrams.net", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dillinger.io", name: "Dillinger", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stackedit.io", name: "StackEdit", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "overleaf.com", name: "Overleaf", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "symbolab.com", name: "Symbolab", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gtmetrix.com", name: "GTmetrix", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chaosium.com", name: "Chaosium", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "d20pfsrd.com", name: "d20PFSRD", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dmsguild.com", name: "DM's Guild", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dandwiki.com", name: "D&D Wiki", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fudan.edu.cn", name: "复旦大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uestc.edu.cn", name: "电子科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "swjtu.edu.cn", name: "西南交通大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zjgsu.edu.cn", name: "浙江工商大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cumtb.edu.cn", name: "中国矿业大学（北京）", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ecust.edu.cn", name: "华东理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ncepu.edu.cn", name: "华北电力大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nuist.edu.cn", name: "南京信息工程大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njust.edu.cn", name: "南京理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njupt.edu.cn", name: "南京邮电大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hrbeu.edu.cn", name: "哈尔滨工程大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kmust.edu.cn", name: "昆明理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hebut.edu.cn", name: "河北工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hunnu.edu.cn", name: "湖南师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xauat.edu.cn", name: "西安建筑科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hkust.edu.hk", name: "香港科技大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "polyu.edu.hk", name: "香港理工大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cityu.edu.hk", name: "香港城市大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stanford.edu", name: "Stanford University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "berkeley.edu", name: "UC Berkeley", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "columbia.edu", name: "Columbia University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uchicago.edu", name: "University of Chicago", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "illinois.edu", name: "UIUC", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "colorado.edu", name: "University of Colorado Boulder", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xclient.info", name: "XClient", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "science.org", name: "Science", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lastexam.ai", name: "Humanity's Last Exam", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bigmodel.cn", name: "智谱 BigModel", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moonshot.cn", name: "Moonshot AI", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moonshot.ai", name: "Moonshot AI", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "iflytek.com", name: "科大讯飞", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "stepfun.com", name: "阶跃星辰", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tiangong.cn", name: "天工", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chatgpt.com", name: "ChatGPT", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "together.ai", name: "Together AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cerebras.ai", name: "Cerebras", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "leonardo.ai", name: "Leonardo.Ai", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "codeium.com", name: "Codeium(现为 Devin)", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lmstudio.ai", name: "LM Studio", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "netlify.app", name: "Netlify", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "netlify.com", name: "Netlify", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dokploy.com", name: "Dokploy", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vivaldi.com", name: "Vivaldi", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tencent.com", name: "腾讯", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hetzner.com", name: "Hetzner", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "thepaper.cn", name: "澎湃新闻", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sina.com.cn", name: "新浪网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "huanqiu.com", name: "环球网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jiemian.com", name: "界面新闻", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "meituan.com", name: "美团", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xhslink.com", name: "小红书", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "toutiao.com", name: "今日头条", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mail.qq.com", name: "QQ邮箱", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uupdump.net", name: "UUP dump", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mongodb.com", name: "MongoDB", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "forgejo.org", name: "Forgejo", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnblogs.com", name: "博客园", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "oschina.net", name: "开源中国", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mozilla.org", name: "Mozilla", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "astro.build", name: "Astro", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "biomejs.dev", name: "Biome", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "prettier.io", name: "Prettier", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "daisyui.com", name: "daisyUI", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mantine.dev", name: "Mantine", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "naiveui.com", name: "Naive UI", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "solidjs.com", name: "SolidJS", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yarnpkg.com", name: "Yarn", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hoyolab.com", name: "HoYoLAB", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kurobbs.com", name: "库街区", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ubisoft.com", name: "Ubisoft", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unity3d.com", name: "Unity", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "steampy.com", name: "SteamPy", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "3dmgame.com", name: "3DM", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "polygon.com", name: "Polygon", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ndrc.gov.cn", name: "国家发展和改革委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "most.gov.cn", name: "科学技术部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "miit.gov.cn", name: "工业和信息化部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "neac.gov.cn", name: "国家民族事务委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "samr.gov.cn", name: "国家市场监督管理总局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nfra.gov.cn", name: "国家金融监督管理总局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "csrc.gov.cn", name: "中国证券监督管理委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nrta.gov.cn", name: "国家广播电视总局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nhsa.gov.cn", name: "国家医疗保障局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "caac.gov.cn", name: "中国民用航空局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ncha.gov.cn", name: "国家文物局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lswz.gov.cn", name: "国家粮食和物资储备局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "safe.gov.cn", name: "国家外汇管理局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnca.gov.cn", name: "国家认证认可监督管理委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nppa.gov.cn", name: "国家新闻出版署", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ncac.gov.cn", name: "国家版权局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sara.gov.cn", name: "国家宗教事务局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nmpa.gov.cn", name: "国家药品监督管理局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnsa.gov.cn", name: "国家航天局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "caea.gov.cn", name: "国家原子能机构", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ccdi.gov.cn", name: "中央纪委国家监委", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "openjdk.org", name: "OpenJDK", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hujiang.com", name: "沪江", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shanbay.com", name: "扇贝", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kekenet.com", name: "可可英语", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gushiwen.cn", name: "古文岛(原古诗文网)", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "udacity.com", name: "Udacity", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "angular.dev", name: "Angular", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "laravel.com", name: "Laravel", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pytorch.org", name: "PyTorch", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "quiltmc.org", name: "Quilt", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minebbs.com", name: "MineBBS", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nytimes.com", name: "The New York Times", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "reuters.com", name: "Reuters", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nbcnews.com", name: "NBC News", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cbsnews.com", name: "CBS News", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "foxnews.com", name: "Fox News", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "notion.site", name: "Notion", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "obsidian.md", name: "Obsidian", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "leetcode.cn", name: "力扣", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "oi-wiki.org", name: "OI Wiki", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "icpc.global", name: "ICPC", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "searxng.org", name: "SearXNG", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "twitter.com", name: "X (Twitter)", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "discord.com", name: "Discord", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tinypng.com", name: "TinyPNG", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "squoosh.app", name: "Squoosh", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dicecho.com", name: "骰声回响", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sjtu.edu.cn", name: "上海交通大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ustc.edu.cn", name: "中国科学技术大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hust.edu.cn", name: "华中科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xjtu.edu.cn", name: "西安交通大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nwpu.edu.cn", name: "西北工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sysu.edu.cn", name: "中山大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nudt.edu.cn", name: "国防科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "buaa.edu.cn", name: "北京航空航天大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bupt.edu.cn", name: "北京邮电大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bfsu.edu.cn", name: "北京外国语大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ecnu.edu.cn", name: "华东师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dlut.edu.cn", name: "大连理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "suda.edu.cn", name: "苏州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usst.edu.cn", name: "上海理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nenu.edu.cn", name: "东北师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nefu.edu.cn", name: "东北林业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cugb.edu.cn", name: "中国地质大学（北京）", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cumt.edu.cn", name: "中国矿业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "buct.edu.cn", name: "北京化工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bjut.edu.cn", name: "北京工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bjfu.edu.cn", name: "北京林业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ustb.edu.cn", name: "北京科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hzau.edu.cn", name: "华中农业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ccnu.edu.cn", name: "华中师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scau.edu.cn", name: "华南农业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scnu.edu.cn", name: "华南师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scut.edu.cn", name: "华南理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njau.edu.cn", name: "南京农业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njnu.edu.cn", name: "南京师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "njfu.edu.cn", name: "南京林业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nuaa.edu.cn", name: "南京航空航天大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hfut.edu.cn", name: "合肥工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dlmu.edu.cn", name: "大连海事大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tyut.edu.cn", name: "太原理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sdnu.edu.cn", name: "山东师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gdut.edu.cn", name: "广东工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gzhu.edu.cn", name: "广州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hznu.edu.cn", name: "杭州师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "whut.edu.cn", name: "武汉理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wust.edu.cn", name: "武汉科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "henu.edu.cn", name: "河南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zjut.edu.cn", name: "浙江工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zjnu.edu.cn", name: "浙江师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zstu.edu.cn", name: "浙江理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hubu.edu.cn", name: "湖北大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fjnu.edu.cn", name: "福建师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xaut.edu.cn", name: "西安理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "snnu.edu.cn", name: "陕西师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cuhk.edu.hk", name: "香港中文大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hkbu.edu.hk", name: "香港浸会大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nthu.edu.tw", name: "清华大学(台湾)", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nycu.edu.tw", name: "阳明交通大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "caltech.edu", name: "Caltech", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "harvard.edu", name: "Harvard University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cornell.edu", name: "Cornell University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kaist.ac.kr", name: "KAIST", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uni-bonn.de", name: "University of Bonn", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "utoronto.ca", name: "University of Toronto", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "youtube.com", name: "YouTube", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spotify.com", name: "Spotify", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "booking.com", name: "Booking.com", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "423down.com", name: "423down", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dl.acm.org", name: "ACM Digital Library", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nature.com", name: "Nature", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zotero.org", name: "Zotero", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aider.chat", name: "Aider", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chatglm.cn", name: "智谱清言", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "doubao.com", name: "豆包", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "minimax.io", name: "MiniMax", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "openai.com", name: "OpenAI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mistral.ai", name: "Mistral AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lmarena.ai", name: "LMArena", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cohere.com", name: "Cohere", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "heygen.com", name: "HeyGen", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cursor.com", name: "Cursor", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ollama.com", name: "Ollama", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "office.com", name: "Microsoft 365", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vercel.app", name: "Vercel", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vercel.com", name: "Vercel", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "floorp.app", name: "Floorp", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aliyun.com", name: "阿里云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "huawei.com", name: "华为", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "alipay.com", name: "支付宝", category: "cn-finance" }
+  - { type: "DOMAIN-SUFFIX", pattern: "guancha.cn", name: "观察者网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "caixin.com", name: "财新网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "eeo.com.cn", name: "经济观察网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "taobao.com", name: "淘宝", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "suning.com", name: "苏宁易购", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "douban.com", name: "豆瓣", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "douyin.com", name: "抖音", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ixigua.com", name: "西瓜视频", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wechat.com", name: "WeChat", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ithome.com", name: "IT之家", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zealer.com", name: "ZEALER", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zol.com.cn", name: "中关村在线", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "chinaz.com", name: "站长之家", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "aizhan.com", name: "爱站网", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "alipan.com", name: "阿里云盘", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xunlei.com", name: "迅雷", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "youdao.com", name: "网易有道", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sqlite.org", name: "SQLite", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "github.com", name: "GitHub", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gitlab.com", name: "GitLab", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "runoob.com", name: "菜鸟教程", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nextjs.org", name: "Next.js", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vitejs.dev", name: "Vite", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "eslint.org", name: "ESLint", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "heroui.com", name: "HeroUI", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shadcn.com", name: "shadcn/ui", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ant.design", name: "Ant Design", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vitest.dev", name: "Vitest", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cypress.io", name: "Cypress", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mihoyo.com", name: "米哈游", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lilith.com", name: "莉莉丝游戏", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wanmei.com", name: "完美世界", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "battle.net", name: "Battle.net", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sega.co.jp", name: "世嘉", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "konami.com", name: "KONAMI", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "capcom.com", name: "Capcom", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "larian.com", name: "Larian Studios", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "garena.com", name: "Garena", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sonkwo.com", name: "杉果游戏", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "keylol.com", name: "其乐 Keylol", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ali213.net", name: "游侠网", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vgtime.com", name: "游戏时光", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mod.gov.cn", name: "国防部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moe.gov.cn", name: "教育部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mps.gov.cn", name: "公安部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mca.gov.cn", name: "民政部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moj.gov.cn", name: "司法部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mof.gov.cn", name: "财政部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mnr.gov.cn", name: "自然资源部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mee.gov.cn", name: "生态环境部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mot.gov.cn", name: "交通运输部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mwr.gov.cn", name: "水利部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moa.gov.cn", name: "农业农村部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mct.gov.cn", name: "文化和旅游部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nhc.gov.cn", name: "国家卫生健康委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mva.gov.cn", name: "退役军人事务部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mem.gov.cn", name: "应急管理部", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pbc.gov.cn", name: "中国人民银行", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ggj.gov.cn", name: "国家机关事务管理局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cma.gov.cn", name: "中国气象局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nea.gov.cn", name: "国家能源局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nda.gov.cn", name: "国家数据局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nia.gov.cn", name: "国家移民管理局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nra.gov.cn", name: "国家铁路局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spb.gov.cn", name: "国家邮政局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "119.gov.cn", name: "国家消防救援局", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sac.gov.cn", name: "国家标准化管理委员会", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gqb.gov.cn", name: "国务院侨务办公室", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hmo.gov.cn", name: "国务院港澳事务办公室", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cac.gov.cn", name: "国家互联网信息办公室", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "npc.gov.cn", name: "全国人大", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spp.gov.cn", name: "最高人民检察院", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "docker.com", name: "Docker", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "golang.org", name: "Go", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nodejs.org", name: "Node.js", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "python.org", name: "Python", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yiibai.com", name: "易百教程", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scribd.com", name: "Scribd", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "roadmap.sh", name: "roadmap.sh", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "whatwg.org", name: "WHATWG", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "svelte.dev", name: "Svelte", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mojang.com", name: "Mojang", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "papermc.io", name: "PaperMC", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bukkit.org", name: "Bukkit", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "klpbbs.com", name: "苦力怕论坛", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ftp.fau.de", name: "FAU Erlangen-Nürnberg", category: "mirrors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usnews.com", name: "U.S. News", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "apnews.com", name: "AP News", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spiegel.de", name: "DER SPIEGEL", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lemonde.fr", name: "Le Monde", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nikkei.com", name: "日本经济新闻", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "logseq.com", name: "Logseq", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "affine.pro", name: "AFFiNE", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "anytype.io", name: "Anytype", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "acwing.com", name: "AcWing", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "atcoder.jp", name: "AtCoder", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kaggle.com", name: "Kaggle", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "debian.org", name: "Debian", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ubuntu.com", name: "Ubuntu", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "redhat.com", name: "Red Hat", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "apache.org", name: "Apache", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "google.com", name: "Google", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fandom.com", name: "Fandom", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "reddit.com", name: "Reddit", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "medium.com", name: "Medium", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "discord.gg", name: "Discord", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "appinn.com", name: "小众软件", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xbeta.info", name: "善用佳软", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zimuku.org", name: "字幕库", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "regexr.com", name: "RegExr", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "coolors.co", name: "Coolors", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "desmos.com", name: "Desmos", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "urlscan.io", name: "urlscan.io", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnmods.net", name: "魔都TRPG", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dicecho.io", name: "骰声回响", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bbs.nga.cn", name: "NGA玩家社区", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gcores.com", name: "机核 GCORES", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "roll20.net", name: "Roll20", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rpgbot.net", name: "RPGBOT", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "modian.com", name: "摩点", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pku.edu.cn", name: "北京大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zju.edu.cn", name: "浙江大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nju.edu.cn", name: "南京大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "whu.edu.cn", name: "武汉大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scu.edu.cn", name: "四川大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jlu.edu.cn", name: "吉林大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hit.edu.cn", name: "哈尔滨工业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bnu.edu.cn", name: "北京师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ruc.edu.cn", name: "中国人民大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cuc.edu.cn", name: "中国传媒大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cau.edu.cn", name: "中国农业大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "seu.edu.cn", name: "东南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tju.edu.cn", name: "天津大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "csu.edu.cn", name: "中南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cqu.edu.cn", name: "重庆大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "neu.edu.cn", name: "东北大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sdu.edu.cn", name: "山东大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ouc.edu.cn", name: "中国海洋大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lzu.edu.cn", name: "兰州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shu.edu.cn", name: "上海大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cug.edu.cn", name: "中国地质大学（武汉）", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cup.edu.cn", name: "中国石油大学（北京）", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "upc.edu.cn", name: "中国石油大学（华东）", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ynu.edu.cn", name: "云南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "imu.edu.cn", name: "内蒙古大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bit.edu.cn", name: "北京理工大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ncu.edu.cn", name: "南昌大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xmu.edu.cn", name: "厦门大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nbu.edu.cn", name: "宁波大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ahu.edu.cn", name: "安徽大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sxu.edu.cn", name: "山西大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gxu.edu.cn", name: "广西大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yzu.edu.cn", name: "扬州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jnu.edu.cn", name: "暨南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hdu.edu.cn", name: "杭州电子科技大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ujs.edu.cn", name: "江苏大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hhu.edu.cn", name: "河海大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "szu.edu.cn", name: "深圳大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hnu.edu.cn", name: "湖南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xtu.edu.cn", name: "湘潭大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ysu.edu.cn", name: "燕山大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fzu.edu.cn", name: "福州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "swu.edu.cn", name: "西南大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gzu.edu.cn", name: "贵州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zzu.edu.cn", name: "郑州大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "qdu.edu.cn", name: "青岛大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnu.edu.cn", name: "首都师范大学", category: "universities-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ntu.edu.tw", name: "台湾大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lib.hku.hk", name: "HKU Libraries", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gatech.edu", name: "Georgia Tech", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "utexas.edu", name: "UT Austin", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "purdue.edu", name: "Purdue University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nus.edu.sg", name: "新加坡国立大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ntu.edu.sg", name: "南洋理工大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "monash.edu", name: "Monash University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "amazon.com", name: "Amazon", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "52pojie.cn", name: "吾爱破解", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pcbeta.com", name: "远景论坛", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "arxiv.org", name: "arXiv", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cqvip.com", name: "维普", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "socpk.com", name: "SOCPK(极客湾)", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tbench.ai", name: "Terminal-Bench", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scale.com", name: "Scale AI", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "metaso.cn", name: "秘塔AI搜索", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "claude.ai", name: "Claude", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "novita.ai", name: "Novita AI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "phind.com", name: "Phind", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "monica.im", name: "Monica", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "deepl.com", name: "DeepL", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "apple.com", name: "Apple", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sj.qq.com", name: "应用宝", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pc.qq.com", name: "腾讯软件中心", category: "app-stores" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gohugo.io", name: "Hugo", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "opera.com", name: "Opera", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ksyun.com", name: "金山云", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ifeng.com", name: "凤凰网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yicai.com", name: "第一财经", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "infzm.com", name: "南方周末", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tmall.com", name: "天猫", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shein.com", name: "SHEIN", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ctrip.com", name: "携程", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zhihu.com", name: "知乎", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "weibo.com", name: "微博", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "im.qq.com", name: "QQ", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "taptap.cn", name: "TapTap", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "smzdm.com", name: "什么值得买", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sspai.com", name: "少数派", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "huxiu.com", name: "虎嗅", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ifanr.com", name: "爱范儿", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "51cto.com", name: "51CTO", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "base64.us", name: "Base64 在线编解码", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ip138.com", name: "IP138", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kugou.com", name: "酷狗音乐", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "iqiyi.com", name: "爱奇艺", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "youku.com", name: "优酷", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mysql.com", name: "MySQL", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "valkey.io", name: "Valkey", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "github.io", name: "GitHub Pages", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gitee.com", name: "Gitee", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "juejin.cn", name: "稀土掘金", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "remix.run", name: "Remix", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "taptap.io", name: "TapTap", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unity.com", name: "Unity", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "moddb.com", name: "ModDB", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tj.gov.cn", name: "天津市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cq.gov.cn", name: "重庆市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gd.gov.cn", name: "广东省人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zj.gov.cn", name: "浙江省人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "js.gov.cn", name: "江苏省人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sd.gov.cn", name: "山东省人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sz.gov.cn", name: "深圳市人民政府", category: "gov-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "europa.eu", name: "European Union", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "canada.ca", name: "Government of Canada", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "elysee.fr", name: "Élysée Palace", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "npmjs.com", name: "npm", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "imooc.com", name: "慕课网", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ke.qq.com", name: "腾讯课堂", category: "learn-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "udemy.com", name: "Udemy", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spring.io", name: "Spring", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vuejs.org", name: "Vue.js", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "react.dev", name: "React", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mcnav.net", name: "MCNav", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bbc.co.uk", name: "BBC", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nhk.or.jp", name: "NHK", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "asahi.com", name: "朝日新闻", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "b3log.org", name: "B3log", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wolai.com", name: "我来 wolai", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yuque.com", name: "语雀", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "flowus.cn", name: "Flowus", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "feishu.cn", name: "飞书", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "notion.so", name: "Notion", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vijos.org", name: "Vijos", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usaco.org", name: "USACO", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nginx.org", name: "NGINX", category: "os-server" }
+  - { type: "DOMAIN-SUFFIX", pattern: "brave.com", name: "Brave", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "baidu.com", name: "百度", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "quora.com", name: "Quora", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yahoo.com", name: "Yahoo!", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gmail.com", name: "Gmail", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "macwk.com", name: "MacWK", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "subhd.com", name: "SubHD", category: "software-download" }
+  - { type: "DOMAIN-SUFFIX", pattern: "remove.bg", name: "remove.bg", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "figma.com", name: "Figma", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "canva.com", name: "Canva", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hackmd.io", name: "HackMD", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shodan.io", name: "Shodan", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ipinfo.io", name: "ipinfo", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "paizo.com", name: "Paizo", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "5esrd.com", name: "5eSRD", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "um.edu.mo", name: "澳门大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "upenn.edu", name: "University of Pennsylvania", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "umich.edu", name: "University of Michigan", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cam.ac.uk", name: "University of Cambridge", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ucl.ac.uk", name: "UCL", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "snu.ac.kr", name: "首尔国立大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kcl.ac.uk", name: "King's College London", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mcgill.ca", name: "McGill University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unibas.ch", name: "University of Basel", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "washu.edu", name: "Washington University in St. Louis", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zd423.com", name: "ZDFans", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "assrt.net", name: "伪射手网", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnki.net", name: "中国知网", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "zdic.net", name: "汉典", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "epoch.ai", name: "Epoch AI", category: "ai-arena" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kimi.com", name: "Kimi", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "grok.com", name: "Grok", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "groq.com", name: "Groq", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "suno.com", name: "Suno", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sider.ai", name: "Sider", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hugo.com", name: "Hugo", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sohu.com", name: "搜狐", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dewu.com", name: "得物", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "1688.com", name: "阿里巴巴1688", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "y.qq.com", name: "QQ音乐", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "v.qq.com", name: "腾讯视频", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "36kr.com", name: "36氪", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "infoq.cn", name: "InfoQ 中文站", category: "cn-tech-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "17ce.com", name: "17CE", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "itdog.cn", name: "ITDOG", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mgtv.com", name: "芒果TV", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cctv.com", name: "央视网", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "redis.io", name: "Redis", category: "database" }
+  - { type: "DOMAIN-SUFFIX", pattern: "csdn.net", name: "CSDN", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "v2ex.com", name: "V2EX", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tuna.moe", name: "清华大学TUNA协会", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nuxt.com", name: "Nuxt", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "deno.com", name: "Deno", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "xbox.com", name: "Xbox", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "sega.com", name: "SEGA", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yystv.cn", name: "游研社", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pypi.org", name: "PyPI", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mcmod.cn", name: "MC百科", category: "minecraft" }
+  - { type: "DOMAIN-SUFFIX", pattern: "time.com", name: "TIME", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "scmp.com", name: "南华早报", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "shimo.im", name: "石墨文档", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kdocs.cn", name: "金山文档", category: "notes" }
+  - { type: "DOMAIN-SUFFIX", pattern: "spoj.com", name: "SPOJ", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bing.com", name: "Bing", category: "search-wiki" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ctan.org", name: "CTAN", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "fast.com", name: "Fast.com", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hkust.hk", name: "香港科技大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "yale.edu", name: "Yale University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "duke.edu", name: "Duke University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uiuc.edu", name: "UIUC", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ucla.edu", name: "UCLA", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ucsd.edu", name: "UC San Diego", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ox.ac.uk", name: "University of Oxford", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ic.ac.uk", name: "Imperial College London", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ed.ac.uk", name: "University of Edinburgh", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ugent.be", name: "Ghent University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unige.ch", name: "University of Geneva", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wisc.edu", name: "University of Wisconsin-Madison", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "youtu.be", name: "YouTube", category: "video-media" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ghxi.com", name: "果核剥壳", category: "gray-software" }
+  - { type: "DOMAIN-SUFFIX", pattern: "doi.org", name: "DOI", category: "academic" }
+  - { type: "DOMAIN-SUFFIX", pattern: "qwen.ai", name: "Qwen", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "poe.com", name: "Poe", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "you.com", name: "You.com", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hexo.io", name: "Hexo", category: "blog-static" }
+  - { type: "DOMAIN-SUFFIX", pattern: "arc.net", name: "Arc", category: "browsers" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ovh.com", name: "OVHcloud", category: "cloud-vendors" }
+  - { type: "DOMAIN-SUFFIX", pattern: "vip.com", name: "唯品会", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "163.com", name: "网易", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tool.lu", name: "在线工具", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "115.com", name: "115网盘", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "kuwo.cn", name: "酷我音乐", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gnu.org", name: "GNU", category: "dev-community" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mui.com", name: "MUI", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "pnpm.io", name: "pnpm", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bh3.com", name: "崩坏3", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "itch.io", name: "itch.io", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gog.com", name: "GOG", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ign.com", name: "IGN", category: "gaming" }
+  - { type: "DOMAIN-SUFFIX", pattern: "who.int", name: "World Health Organization", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "imf.org", name: "International Monetary Fund", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wto.org", name: "World Trade Organization", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usa.gov", name: "USA.gov", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "edx.org", name: "edX", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "php.net", name: "PHP", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "wsj.com", name: "The Wall Street Journal", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bbc.com", name: "BBC", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cnn.com", name: "CNN", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cses.fi", name: "CSES", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "dmoj.ca", name: "DMOJ", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "time.is", name: "Time.is", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "draw.io", name: "draw.io", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "trow.cc", name: "The Ring of Wonder", category: "trpg-boardgames" }
+  - { type: "DOMAIN-SUFFIX", pattern: "mit.edu", name: "MIT", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "cmu.edu", name: "Carnegie Mellon University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jhu.edu", name: "Johns Hopkins University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "nyu.edu", name: "NYU", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ethz.ch", name: "ETH Zürich", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "epfl.ch", name: "EPFL", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "unc.edu", name: "UNC Chapel Hill", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "usc.edu", name: "University of Southern California", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "exa.ai", name: "Exa", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "v0.dev", name: "v0", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jan.ai", name: "Jan", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gmw.cn", name: "光明网", category: "cn-news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jd.com", name: "京东", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ele.me", name: "饿了么", category: "cn-shopping" }
+  - { type: "DOMAIN-SUFFIX", pattern: "b23.tv", name: "哔哩哔哩(短链)", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "qq.com", name: "腾讯网", category: "cn-social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "360.cn", name: "360", category: "cn-utils" }
+  - { type: "DOMAIN-SUFFIX", pattern: "iq.com", name: "iQIYI", category: "cn-video" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bun.sh", name: "Bun", category: "dev-frameworks" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tap.io", name: "TapTap", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "2k.com", name: "2K", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ea.com", name: "EA", category: "game-companies" }
+  - { type: "DOMAIN-SUFFIX", pattern: "un.org", name: "United Nations", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "gov.uk", name: "GOV.UK", category: "gov" }
+  - { type: "DOMAIN-SUFFIX", pattern: "go.dev", name: "Go", category: "languages" }
+  - { type: "DOMAIN-SUFFIX", pattern: "w3.org", name: "W3C", category: "learn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ft.com", name: "Financial Times", category: "news" }
+  - { type: "DOMAIN-SUFFIX", pattern: "loj.ac", name: "LibreOJ", category: "oj" }
+  - { type: "DOMAIN-SUFFIX", pattern: "jwt.io", name: "JWT.io", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ray.so", name: "ray.so", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "hku.hk", name: "香港大学", category: "universities-hk-mo-tw" }
+  - { type: "DOMAIN-SUFFIX", pattern: "tum.de", name: "慕尼黑工业大学", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "lmu.de", name: "LMU Munich", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ubc.ca", name: "University of British Columbia", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "rug.nl", name: "University of Groningen", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uio.no", name: "University of Oslo", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uzh.ch", name: "University of Zurich", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "psl.eu", name: "Université PSL", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "01.ai", name: "01.AI", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "bt.cn", name: "宝塔面板", category: "cn-tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "x.com", name: "X", category: "social" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ip.sb", name: "IP.SB", category: "tools" }
+  - { type: "DOMAIN-SUFFIX", pattern: "au.dk", name: "Aarhus University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ki.se", name: "Karolinska Institutet", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "ku.dk", name: "University of Copenhagen", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uu.se", name: "Uppsala University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "uu.nl", name: "Utrecht University", category: "universities" }
+  - { type: "DOMAIN-SUFFIX", pattern: "z.ai", name: "Z.ai", category: "ai-cn" }
+  - { type: "DOMAIN-SUFFIX", pattern: "x.ai", name: "xAI", category: "ai" }
+  - { type: "DOMAIN-SUFFIX", pattern: "t.me", name: "Telegram", category: "social" }
