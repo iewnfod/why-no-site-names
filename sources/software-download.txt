@@ -12,3 +12,4 @@ DOMAIN-SUFFIX,subhd.com,SubHD
 DOMAIN-SUFFIX,zimuku.org,字幕库
 DOMAIN-SUFFIX,opensubtitles.org,OpenSubtitles
 DOMAIN-SUFFIX,thosefree.com,那些免费的砖
+DOMAIN-SUFFIX,okaapps.com,Oka Apps
