@@ -17,5 +17,6 @@ DOMAIN-SUFFIX,reddit.com,Reddit
 DOMAIN-SUFFIX,medium.com,Medium
 DOMAIN-SUFFIX,yahoo.com,Yahoo!
 DOMAIN-SUFFIX,bing.com,Bing
+DOMAIN-SUFFIX,yandex.com,Yandex
 DOMAIN-SUFFIX,moegirl.org.cn,萌娘百科
 DOMAIN-SUFFIX,so.com,360搜索
