@@ -39,7 +39,7 @@ Grab whatever format suits you. Inside the two branches the files sit at the roo
 
 | File | Shape |
 |---|---|
-| `dist/site-names.json` | `{ meta, rules: [{ type, pattern, name, category }] }` — full fidelity |
+| `dist/site-names.json` | `{ meta, rules: [{ type, pattern, name, category, optional }] }` — full fidelity |
 | `dist/site-names.simple.json` | `{ meta, domain: {...}, suffix: {...} }` — flat maps, covers 99% of use |
 | `dist/site-names.toml` | `[meta]` + `[[rules]]` |
 | `dist/site-names.yaml` | same structure as JSON |

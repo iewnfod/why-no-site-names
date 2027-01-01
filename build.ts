@@ -31,6 +31,8 @@ interface Rule {
   name: string;
   /** source file stem, e.g. "ai-cn" */
   category: string;
+  /** true when the rule comes from optional/ rather than sources/ */
+  optional: boolean;
 }
 
 interface Problem {
@@ -63,7 +65,7 @@ const CONTROL_RE = /[\u0000-\u001f\u007f]/;
 
 class ParseError extends Error {}
 
-function parseLine(raw: string, file: string, lineNo: number): { rule?: Rule; comment?: string } {
+function parseLine(raw: string, file: string, lineNo: number, optional: boolean): { rule?: Rule; comment?: string } {
   const line = raw.trim();
   if (!line) return {};
   if (line.startsWith('#')) return { comment: line.slice(1).trim() };
@@ -109,6 +111,7 @@ function parseLine(raw: string, file: string, lineNo: number): { rule?: Rule; co
       pattern: type === 'REGEX' || type === 'DOMAIN-KEYWORD' ? pattern : pattern.toLowerCase(),
       name,
       category: basename(file, '.txt'),
+      optional,
     },
   };
 }
@@ -121,13 +124,13 @@ function findTrailingComment(line: string): number {
   return -1;
 }
 
-function parseFile(path: string): { rules: Rule[]; comments: string[] } {
+function parseFile(path: string, optional: boolean): { rules: Rule[]; comments: string[] } {
   const text = readFileSync(path, 'utf8');
   const file = relative(ROOT, path);
   const rules: Rule[] = [];
   const comments: string[] = [];
   text.split(/\r?\n/).forEach((raw, idx) => {
-    const parsed = parseLine(raw, file, idx + 1);
+    const parsed = parseLine(raw, file, idx + 1, optional);
     if (parsed.comment !== undefined) comments.push(parsed.comment);
     if (parsed.rule) rules.push(parsed.rule);
   });
@@ -258,6 +261,7 @@ function exportToml(rules: Rule[], withOptional: boolean): string {
     lines.push(`pattern = ${q(r.pattern)}`);
     lines.push(`name = ${q(r.name)}`);
     lines.push(`category = ${q(r.category)}`);
+    lines.push(`optional = ${r.optional}`);
     lines.push('');
   }
   return lines.join('\n');
@@ -275,7 +279,7 @@ function exportYaml(rules: Rule[], withOptional: boolean): string {
   lines.push(`  count: ${rules.length}`);
   lines.push('rules:');
   for (const r of rules) {
-    lines.push(`  - { type: ${q(r.type)}, pattern: ${q(r.pattern)}, name: ${q(r.name)}, category: ${q(r.category)} }`);
+    lines.push(`  - { type: ${q(r.type)}, pattern: ${q(r.pattern)}, name: ${q(r.name)}, category: ${q(r.category)}, optional: ${r.optional} }`);
   }
   return lines.join('\n') + '\n';
 }
@@ -324,8 +328,8 @@ function build(withOptional: boolean): { files: Map<string, string>; result: Bui
   }
 
   const all: Rule[] = [];
-  for (const { p } of files) {
-    const { rules } = parseFile(p);
+  for (const { p, optional } of files) {
+    const { rules } = parseFile(p, optional);
     all.push(...rules);
   }
 
