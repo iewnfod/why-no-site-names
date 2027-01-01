@@ -98,3 +98,4 @@ DOMAIN-SUFFIX,js.gov.cn,江苏省人民政府
 DOMAIN-SUFFIX,sd.gov.cn,山东省人民政府
 DOMAIN-SUFFIX,sz.gov.cn,深圳市人民政府
 DOMAIN-SUFFIX,hangzhou.gov.cn,杭州市人民政府
+DOMAIN-SUFFIX,conac.cn,政务和公益机构域名注册管理中心

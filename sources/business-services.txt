@@ -1,0 +1,10 @@
+# 国际商业服务与 SaaS
+# Business Services & SaaS (International)
+# section: 生活 · 消费 · 软件
+# section: Lifestyle · Shopping · Software
+
+DOMAIN-SUFFIX,shopify.com,Shopify
+DOMAIN-SUFFIX,godaddy.com,GoDaddy
+DOMAIN-SUFFIX,stripe.com,Stripe
+DOMAIN-SUFFIX,wise.com,Wise
+DOMAIN-SUFFIX,jotform.com,Jotform

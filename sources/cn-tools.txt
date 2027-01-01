@@ -23,3 +23,12 @@ DOMAIN-SUFFIX,jiejingku.com,捷径库
 DOMAIN-SUFFIX,jiejingku.net,捷径库
 DOMAIN-SUFFIX,ttyunsou.com,探索兔
 DOMAIN-SUFFIX,996.ninja,996忍者
+DOMAIN-SUFFIX,mingyannet.com,名言网
+DOMAIN-SUFFIX,liemingwang.com,猎名网
+DOMAIN-SUFFIX,weiqiming.com,微起名网
+DOMAIN-SUFFIX,oray.com,贝锐
+DOMAIN-SUFFIX,sunlogin.oray.com,贝锐向日葵
+DOMAIN-SUFFIX,pgy.oray.com,贝锐蒲公英
+DOMAIN-SUFFIX,hsk.oray.com,贝锐花生壳
+DOMAIN-SUFFIX,yct.oray.com,洋葱头
+DOMAIN-SUFFIX,os.oray.com,OrayOS

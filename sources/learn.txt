@@ -39,3 +39,5 @@ DOMAIN-SUFFIX,pytorch.org,PyTorch
 DOMAIN-SUFFIX,scikit-learn.org,scikit-learn
 DOMAIN-SUFFIX,ted.com,TED
 DOMAIN-SUFFIX,babadum.com,Ba Ba Dum
+DOMAIN-SUFFIX,vocabulary.com,Vocabulary.com
+DOMAIN-SUFFIX,howtogeek.com,How-To Geek

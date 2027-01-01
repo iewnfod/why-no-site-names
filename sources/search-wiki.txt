@@ -20,3 +20,4 @@ DOMAIN-SUFFIX,bing.com,Bing
 DOMAIN-SUFFIX,yandex.com,Yandex
 DOMAIN-SUFFIX,moegirl.org.cn,萌娘百科
 DOMAIN-SUFFIX,so.com,360搜索
+DOMAIN-SUFFIX,sogou.com,搜狗

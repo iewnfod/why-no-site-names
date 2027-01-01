@@ -11,3 +11,19 @@ DOMAIN-SUFFIX,redhat.com,Red Hat
 DOMAIN-SUFFIX,nginx.org,NGINX
 DOMAIN-SUFFIX,apache.org,Apache
 DOMAIN-SUFFIX,readthedocs.io,Read the Docs
+DOMAIN-SUFFIX,linux.org,Linux.org
+DOMAIN-SUFFIX,linuxmint.com,Linux Mint
+DOMAIN-SUFFIX,distrowatch.com,DistroWatch.com
+DOMAIN-SUFFIX,archlinuxarm.org,Arch Linux ARM
+DOMAIN-SUFFIX,itsfoss.com,It's FOSS
+DOMAIN-SUFFIX,distro-finder.com,DistroFinder
+DOMAIN-SUFFIX,linuxbasecamp.com,Linux Basecamp
+DOMAIN-SUFFIX,cachyos.org,CachyOS
+DOMAIN-SUFFIX,wiki.cachyos.org,CachyOS Wiki
+DOMAIN-SUFFIX,endeavouros.com,EndeavourOS
+DOMAIN-SUFFIX,learnlinux.tv,Learn Linux TV,LLTV
+DOMAIN-SUFFIX,ubuntu-mate.org,Ubuntu MATE
+DOMAIN-SUFFIX,zorin.com,Zorin
+DOMAIN-SUFFIX,system76.com,System76
+DOMAIN-SUFFIX,kali.org,Kali Linux
+DOMAIN-SUFFIX,centos.org,The CentOS Project
