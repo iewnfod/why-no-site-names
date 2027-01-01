@@ -6,6 +6,9 @@
  * validates them, detects conflicts, and exports dist/ artifacts in
  * JSON / TOML / YAML / SearXNG-JS.
  *
+ * Rule lines are TYPE,pattern,name with an optional 4th field of alternate
+ * names separated by "|": DOMAIN-SUFFIX,bt.cn,宝塔面板,宝塔|BT Panel
+ *
  * Requires Node >= 22.6 (native TypeScript type stripping). Zero dependencies.
  *
  *   node build.ts                  build from sources/ only
@@ -29,6 +32,8 @@ interface Rule {
   type: RuleType;
   pattern: string;
   name: string;
+  /** alternate names (abbreviations, other-language form, former name); empty when absent */
+  alternateNames: string[];
   /** source file stem, e.g. "ai-cn" */
   category: string;
   /** true when the rule comes from optional/ rather than sources/ */
@@ -75,10 +80,10 @@ function parseLine(raw: string, file: string, lineNo: number, optional: boolean)
   const body = hashIdx >= 0 ? line.slice(0, hashIdx).trim() : line;
 
   const parts = body.split(',').map((p) => p.trim());
-  if (parts.length !== 3) {
-    throw new ParseError(`${file}:${lineNo}: expected TYPE,pattern,name — got "${raw}"`);
+  if (parts.length !== 3 && parts.length !== 4) {
+    throw new ParseError(`${file}:${lineNo}: expected TYPE,pattern,name[,alt1|alt2…] — got "${raw}"`);
   }
-  const [typeRaw, pattern, name] = parts;
+  const [typeRaw, pattern, name, altField] = parts;
   if (!(TYPES as readonly string[]).includes(typeRaw)) {
     throw new ParseError(`${file}:${lineNo}: unknown rule type "${typeRaw}" (use ${TYPES.join(', ')})`);
   }
@@ -105,15 +110,36 @@ function parseLine(raw: string, file: string, lineNo: number, optional: boolean)
     throw new ParseError(`${file}:${lineNo}: DOMAIN-KEYWORD should be a bare keyword (no dots) — use DOMAIN-SUFFIX for domains`);
   }
 
+  const alternateNames = parseAlternateNames(altField, name, file, lineNo);
+
   return {
     rule: {
       type,
       pattern: type === 'REGEX' || type === 'DOMAIN-KEYWORD' ? pattern : pattern.toLowerCase(),
       name,
+      alternateNames,
       category: basename(file, '.txt'),
       optional,
     },
   };
+}
+
+/** Parse the optional 4th field: alternate names separated by "|". Absent field → []. */
+function parseAlternateNames(field: string | undefined, name: string, file: string, lineNo: number): string[] {
+  if (field === undefined) return [];
+  if (!field) {
+    throw new ParseError(`${file}:${lineNo}: empty alternate names — write name,alt1|alt2 or drop the 4th field`);
+  }
+  const seen = new Set<string>();
+  return field.split('|').map((raw) => {
+    const alt = raw.trim();
+    if (!alt) throw new ParseError(`${file}:${lineNo}: empty alternate name in "${field}"`);
+    if (CONTROL_RE.test(alt)) throw new ParseError(`${file}:${lineNo}: control characters are not allowed`);
+    if (alt === name) throw new ParseError(`${file}:${lineNo}: alternate name "${alt}" duplicates the name`);
+    if (seen.has(alt)) throw new ParseError(`${file}:${lineNo}: duplicate alternate name "${alt}"`);
+    seen.add(alt);
+    return alt;
+  });
 }
 
 /** Find a "#" that starts a trailing comment: must be at start or preceded by whitespace. */
@@ -153,6 +179,15 @@ function keyOf(r: Rule): string {
   return `${r.type} ${r.pattern}`;
 }
 
+/** " [a | b]" when the rule has alternate names, "" otherwise — for conflict messages. */
+function altLabel(r: Rule): string {
+  return r.alternateNames.length ? ` [${r.alternateNames.join(' | ')}]` : '';
+}
+
+function sameAlternateNames(a: Rule, b: Rule): boolean {
+  return a.alternateNames.length === b.alternateNames.length && a.alternateNames.every((x, i) => x === b.alternateNames[i]);
+}
+
 function analyze(rules: Rule[]): BuildResult {
   const problems: Problem[] = [];
   const seen = new Map<string, Rule>();
@@ -162,13 +197,13 @@ function analyze(rules: Rule[]): BuildResult {
     const k = keyOf(r);
     const prev = seen.get(k);
     if (prev) {
-      if (prev.name === r.name) {
+      if (prev.name === r.name && sameAlternateNames(prev, r)) {
         problems.push({ level: 'warn', message: `duplicate ${k} = "${r.name}" in ${prev.category} & ${r.category}; kept once` });
         continue;
       }
       problems.push({
         level: 'error',
-        message: `conflict: ${k} is "${prev.name}" (${prev.category}) but also "${r.name}" (${r.category})`,
+        message: `conflict: ${k} is "${prev.name}"${altLabel(prev)} (${prev.category}) but also "${r.name}"${altLabel(r)} (${r.category})`,
       });
       continue;
     }
@@ -260,6 +295,7 @@ function exportToml(rules: Rule[], withOptional: boolean): string {
     lines.push(`type = ${q(r.type)}`);
     lines.push(`pattern = ${q(r.pattern)}`);
     lines.push(`name = ${q(r.name)}`);
+    lines.push(`alternateNames = [${r.alternateNames.map(q).join(', ')}]`);
     lines.push(`category = ${q(r.category)}`);
     lines.push(`optional = ${r.optional}`);
     lines.push('');
@@ -279,7 +315,7 @@ function exportYaml(rules: Rule[], withOptional: boolean): string {
   lines.push(`  count: ${rules.length}`);
   lines.push('rules:');
   for (const r of rules) {
-    lines.push(`  - { type: ${q(r.type)}, pattern: ${q(r.pattern)}, name: ${q(r.name)}, category: ${q(r.category)}, optional: ${r.optional} }`);
+    lines.push(`  - { type: ${q(r.type)}, pattern: ${q(r.pattern)}, name: ${q(r.name)}, alternateNames: [${r.alternateNames.map(q).join(', ')}], category: ${q(r.category)}, optional: ${r.optional} }`);
   }
   return lines.join('\n') + '\n';
 }

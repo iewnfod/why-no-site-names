@@ -5,7 +5,7 @@
 
 DOMAIN-SUFFIX,base64.us,Base64 在线编解码
 DOMAIN-SUFFIX,tool.lu,在线工具
-DOMAIN-SUFFIX,bt.cn,宝塔面板
+DOMAIN-SUFFIX,bt.cn,宝塔面板,宝塔|BT Panel
 DOMAIN-SUFFIX,ip138.com,IP138
 DOMAIN-SUFFIX,chinaz.com,站长之家
 DOMAIN-SUFFIX,aizhan.com,爱站网

@@ -20,7 +20,7 @@ DOMAIN-SUFFIX,v2ex.com,V2EX
 DOMAIN-SUFFIX,segmentfault.com,SegmentFault
 DOMAIN-SUFFIX,oschina.net,开源中国
 DOMAIN-SUFFIX,mozilla.org,Mozilla
-DOMAIN-SUFFIX,developer.mozilla.org,MDN Web Docs
+DOMAIN-SUFFIX,developer.mozilla.org,MDN Web Docs,MDN
 DOMAIN-SUFFIX,learn.microsoft.com,Microsoft Learn
 DOMAIN-SUFFIX,developer.apple.com,Apple Developer
 DOMAIN-SUFFIX,developer.huawei.com,华为开发者
