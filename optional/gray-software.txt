@@ -14,3 +14,4 @@ DOMAIN-SUFFIX,423down.com,423down
 DOMAIN-SUFFIX,xclient.info,XClient
 DOMAIN-SUFFIX,assrt.net,伪射手网
 DOMAIN-SUFFIX,xiaobaipan.com,小白盘
+DOMAIN-SUFFIX,qijishow.com,奇迹秀

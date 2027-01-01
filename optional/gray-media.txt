@@ -1,0 +1,14 @@
+# 灰色影视与音乐站（盗版在线观看 / 免费下载类）
+# Gray media sites (pirated streaming / music download)
+# 本文件默认不参与构建：`node build.ts --with-optional` 才会包含。
+# Excluded from the default build; pass `node build.ts --with-optional` to include it.
+# 收录仅为把域名映射为名称，不代表本项目认可其内容；请自行评估所在地法律风险。
+# Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping.
+# section: optional
+
+DOMAIN-SUFFIX,iysdq.tv,影视大全
+DOMAIN-SUFFIX,zndy.top,宅男影视
+DOMAIN-SUFFIX,xcyycn.com,星辰影院
+DOMAIN-SUFFIX,youvod.tv,YOU视频
+DOMAIN-SUFFIX,qinggua.net,青瓜影院
+DOMAIN-SUFFIX,music.txqq.pro,全网音乐免费下载

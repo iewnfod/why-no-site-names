@@ -20,6 +20,7 @@ was built from.
 attribution when you redistribute it. All trademarks belong to their respective owners; this
 project is not affiliated with any of the listed websites.
 
-> `dist-all` includes `optional/gray-software.txt`, a list of cracked-software / piracy /
-> drive-by-download sites. Inclusion is purely a domain-to-name mapping and is not an endorsement —
-> assess the legal situation in your jurisdiction before shipping it.
+> `dist-all` includes the `optional/gray-*.txt` files (`gray-software`, `gray-media`, `gray-ebooks`,
+> `gray-netdisk`), which list cracked-software / piracy / drive-by-download sites by type. Inclusion is
+> purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your
+> jurisdiction before shipping it.

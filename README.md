@@ -83,7 +83,7 @@ function siteName(hostname) {
 
 ## Optional categories
 
-`optional/gray-software.txt` lists cracked-software / piracy / drive-by-download sites. It is **excluded from the default build**, from the `dist` branch and from releases; it only appears in `dist-all` (`pnpm build:all`). Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping it.
+The `optional/gray-*.txt` files list gray sites by type: `gray-software.txt` (cracked-software / piracy / drive-by-download), `gray-media.txt` (pirated streaming and music download), `gray-ebooks.txt` (pirated ebooks), `gray-netdisk.txt` (aggregated netdisk search and sharing forums). It is **excluded from the default build**, from the `dist` branch and from releases; it only appears in `dist-all` (`pnpm build:all`). Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping it.
 
 ## Ranking-driven bulk updates
 

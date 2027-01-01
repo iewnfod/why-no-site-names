@@ -1,0 +1,12 @@
+# 灰色网盘资源站（网盘资源聚合搜索 / 分享论坛类）
+# Gray cloud-drive sites (aggregated netdisk search / sharing forums)
+# 本文件默认不参与构建：`node build.ts --with-optional` 才会包含。
+# Excluded from the default build; pass `node build.ts --with-optional` to include it.
+# 收录仅为把域名映射为名称，不代表本项目认可其内容；请自行评估所在地法律风险。
+# Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping.
+# section: optional
+
+DOMAIN-SUFFIX,wp.lbseo.cn,盘搜搜
+DOMAIN-SUFFIX,panso567.com,聚盘搜
+DOMAIN-SUFFIX,panso678.com,盘搜吧
+DOMAIN-SUFFIX,pan666.net,Panwiki

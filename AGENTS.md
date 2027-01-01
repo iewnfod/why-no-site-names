@@ -25,7 +25,7 @@ or reach the network, say so and stop — a missing rule costs nothing, a wrong 
 | Path | Role |
 |---|---|
 | `sources/<category>.txt` | rules built by default; one category per file |
-| `optional/gray-software.txt` | cracked / pirated / drive-by-download sites — **never** put these in `sources/` |
+| `optional/gray-*.txt` | gray sites split by type: `gray-software` (cracked / pirated / drive-by-download), `gray-media` (pirated streaming / music), `gray-ebooks` (pirated ebooks), `gray-netdisk` (netdisk search / sharing) — **never** put these in `sources/` |
 | `dist/` | generated, git-ignored. **Never commit or edit by hand**; CI publishes it to the `dist` / `dist-all` branches |
 | `build.ts` | parser + validator + exporters (Node ≥ 22.6, zero deps). Do not loosen it to make a rule pass |
 
@@ -126,8 +126,8 @@ A reviewer should be able to re-run your commands and get the same answer.
    pattern (e.g. every `*.ac.uk` is a UK university) — and verify several members of the family, not one.
 2. **Pattern**: lowercase, no `www.` in a suffix, registrable domain (not a CDN or shared-hosting suffix).
 3. **Category**: the existing `sources/*.txt` that fits. Create a new file only when nothing fits.
-4. **Gray sites** (cracked software, piracy, drive-by download, cloud-drive referral) → `optional/gray-software.txt`
-   with the default build left untouched.
+4. **Gray sites** (cracked software, piracy, drive-by download, cloud-drive referral) → the matching `optional/gray-*.txt`
+   file (`gray-software` / `gray-media` / `gray-ebooks` / `gray-netdisk`), with the default build left untouched.
 
 ## Workflow — exact sequence
 

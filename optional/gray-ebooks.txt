@@ -1,0 +1,11 @@
+# 灰色电子书站（盗版电子书下载 / 资源分享类）
+# Gray ebook sites (pirated ebook download / sharing)
+# 本文件默认不参与构建：`node build.ts --with-optional` 才会包含。
+# Excluded from the default build; pass `node build.ts --with-optional` to include it.
+# 收录仅为把域名映射为名称，不代表本项目认可其内容；请自行评估所在地法律风险。
+# Inclusion is purely a domain-to-name mapping and is not an endorsement — assess the legal situation in your jurisdiction before shipping.
+# section: optional
+
+DOMAIN-SUFFIX,lunarora.com,鹿鸣川
+DOMAIN-SUFFIX,pdfs.top,金屋电子书
+DOMAIN-SUFFIX,zhihailib.com,知海图书馆
