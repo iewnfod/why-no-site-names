@@ -17,3 +17,5 @@ DOMAIN-SUFFIX,ovh.com,OVHcloud
 DOMAIN-SUFFIX,servarica.com,Servarica
 DOMAIN-SUFFIX,tailscale.com,Tailscale
 DOMAIN-SUFFIX,zerotier.com,ZeroTier
+DOMAIN-SUFFIX,yecaoyun.com,野草云
+DOMAIN-SUFFIX,cdn5.com,CDN5.com

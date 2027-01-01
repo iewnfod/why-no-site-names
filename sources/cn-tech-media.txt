@@ -20,3 +20,7 @@ DOMAIN-SUFFIX,chiphell.com,Chiphell(CHH)
 DOMAIN-SUFFIX,zealer.com,ZEALER
 DOMAIN-SUFFIX,zol.com.cn,中关村在线
 DOMAIN-SUFFIX,pconline.com.cn,太平洋电脑网
+DOMAIN-SUFFIX,v2rayssr.com,V2RaySSR综合网
+DOMAIN-SUFFIX,digvps.com,DigVPS
+DOMAIN-SUFFIX,lumovps.com,LumoVPS
+DOMAIN-SUFFIX,zrblog.net,赵容部落
