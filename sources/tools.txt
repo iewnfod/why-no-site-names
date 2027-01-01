@@ -60,3 +60,16 @@ DOMAIN-SUFFIX,gtmetrix.com,GTmetrix
 DOMAIN-SUFFIX,validator.w3.org,W3C Validator
 DOMAIN-SUFFIX,ipwhois.io,IPWHOIS.io
 DOMAIN-SUFFIX,similarweb.com,Similarweb
+DOMAIN-SUFFIX,pixabay.com,Pixabay
+DOMAIN-SUFFIX,unsplash.com,Unsplash
+DOMAIN-SUFFIX,pexels.com,Pexels
+DOMAIN-SUFFIX,pxhere.com,PxHere
+DOMAIN-SUFFIX,wallhaven.cc,wallhaven.cc
+DOMAIN-SUFFIX,watermark-remover.net,Watermark Remover
+DOMAIN-SUFFIX,imgonline.com.ua,IMG online
+DOMAIN-SUFFIX,imagesplitter.vip,Image Splitter
+DOMAIN-SUFFIX,imagemator.com,Imagemator
+DOMAIN-SUFFIX,aixdownloader.com,AixDownloader
+DOMAIN-SUFFIX,unscreen.com,Canva
+DOMAIN-SUFFIX,22.do,Temporary Mail
+DOMAIN-SUFFIX,flourish.studio,Flourish

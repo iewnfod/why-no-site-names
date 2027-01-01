@@ -11,3 +11,4 @@ DOMAIN-SUFFIX,360.cn,360
 DOMAIN-SUFFIX,youdao.com,网易有道
 DOMAIN-SUFFIX,quark.cn,夸克
 DOMAIN-SUFFIX,pan.quark.cn,夸克网盘
+DOMAIN-SUFFIX,aliyundrive.com,阿里云盘

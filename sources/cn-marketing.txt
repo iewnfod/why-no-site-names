@@ -1,0 +1,22 @@
+# 国内营销、运营与排行榜
+# Marketing, Operations & Rankings (China)
+# section: 搜索 · 百科 · 资讯 · 社交
+# section: Search · Encyclopedias · News · Social
+
+DOMAIN-SUFFIX,newrank.cn,新榜
+DOMAIN-SUFFIX,gsdata.cn,清博智能
+DOMAIN-SUFFIX,shanghairanking.cn,软科
+DOMAIN-SUFFIX,hurun.net,胡润百富
+DOMAIN-SUFFIX,maigoo.com,买购网
+DOMAIN-SUFFIX,niaogebiji.com,鸟哥笔记
+DOMAIN-SUFFIX,91yunying.com,91运营网
+DOMAIN-SUFFIX,meihua.info,梅花网
+DOMAIN-SUFFIX,iwebad.com,网络广告人社区
+DOMAIN-SUFFIX,adquan.com,广告门
+DOMAIN-SUFFIX,socialbeta.com,SocialBeta
+DOMAIN-SUFFIX,oceanengine.com,巨量引擎
+DOMAIN-SUFFIX,jutuike.com,聚推客联盟
+DOMAIN-SUFFIX,doulaoban.com,抖老板
+DOMAIN-SUFFIX,yunzhanxinxi.com,云瞻开放平台
+DOMAIN-SUFFIX,tky.com,淘客易
+DOMAIN-SUFFIX,xuandan.com,选单网

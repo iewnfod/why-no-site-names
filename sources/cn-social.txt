@@ -32,3 +32,4 @@ DOMAIN-SUFFIX,sports.163.com,网易体育
 DOMAIN-SUFFIX,game.163.com,网易游戏
 DOMAIN-SUFFIX,music.163.com,网易云音乐
 DOMAIN-SUFFIX,taptap.cn,TapTap
+DOMAIN-SUFFIX,usold.cn,回忆网

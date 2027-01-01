@@ -17,3 +17,10 @@ DOMAIN-SUFFIX,dokploy.com,Dokploy
 DOMAIN-SUFFIX,blog.daimona.cn,Daimon's Blog
 DOMAIN-SUFFIX,eastondev.com,Easton Dev
 DOMAIN-SUFFIX,xiaozha.org,小吒博客
+DOMAIN-SUFFIX,ruanyifeng.com,阮一峰的个人网站
+DOMAIN-SUFFIX,tumutanzi.com,土木坛子
+DOMAIN-SUFFIX,tw93.fun,Tw93 的博客
+DOMAIN-SUFFIX,weekly.tw93.fun,潮流周刊
+DOMAIN-SUFFIX,hutusi.com,胡涂说
+DOMAIN-SUFFIX,antfu.me,Anthony Fu
+DOMAIN-SUFFIX,yeeach.com,出家如初，成佛有余

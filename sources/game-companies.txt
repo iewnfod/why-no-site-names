@@ -91,3 +91,6 @@ DOMAIN-SUFFIX,fromsoftware.jp,FromSoftware
 DOMAIN-SUFFIX,larian.com,Larian Studios
 DOMAIN-SUFFIX,paradoxinteractive.com,Paradox Interactive
 DOMAIN-SUFFIX,garena.com,Garena
+
+# 电竞外设
+DOMAIN-SUFFIX,ttesports.com,Tt eSPORTS

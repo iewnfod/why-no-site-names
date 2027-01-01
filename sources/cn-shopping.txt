@@ -18,3 +18,11 @@ DOMAIN-SUFFIX,meituan.com,美团
 DOMAIN-SUFFIX,dianping.com,大众点评
 DOMAIN-SUFFIX,ele.me,饿了么
 DOMAIN-SUFFIX,ctrip.com,携程
+DOMAIN-SUFFIX,melaleuca.com.cn,美乐家
+DOMAIN-SUFFIX,damai.cn,大麦网
+DOMAIN-SUFFIX,cnrmall.com,央广购物
+DOMAIN-SUFFIX,wbiao.cn,万表
+DOMAIN-SUFFIX,zazhipu.com,杂志铺
+DOMAIN-SUFFIX,jiuxian.com,酒仙
+DOMAIN-SUFFIX,nosetime.com,香水时代
+DOMAIN-SUFFIX,lizhi.shop,数码荔枝

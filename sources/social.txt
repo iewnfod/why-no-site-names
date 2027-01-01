@@ -13,3 +13,4 @@ DOMAIN-SUFFIX,t.me,Telegram
 DOMAIN-SUFFIX,discord.com,Discord
 DOMAIN-SUFFIX,discord.gg,Discord
 DOMAIN-SUFFIX,gmail.com,Gmail
+DOMAIN-SUFFIX,producthunt.com,Product Hunt

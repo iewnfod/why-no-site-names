@@ -19,3 +19,5 @@ DOMAIN-SUFFIX,tailscale.com,Tailscale
 DOMAIN-SUFFIX,zerotier.com,ZeroTier
 DOMAIN-SUFFIX,yecaoyun.com,野草云
 DOMAIN-SUFFIX,cdn5.com,CDN5.com
+DOMAIN-SUFFIX,mi.com,小米
+DOMAIN-SUFFIX,honor.com,荣耀

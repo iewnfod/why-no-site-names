@@ -12,3 +12,4 @@ DOMAIN-SUFFIX,epicgames.com,Epic Games
 DOMAIN-SUFFIX,booking.com,Booking.com
 DOMAIN-SUFFIX,amazon.com,Amazon
 DOMAIN-SUFFIX,imdb.com,IMDb
+DOMAIN-SUFFIX,ebay.com,eBay

@@ -9,6 +9,9 @@ DOMAIN-SUFFIX,office.com,Microsoft 365
 DOMAIN-SUFFIX,apple.com,Apple
 DOMAIN-SUFFIX,play.google.com,Google Play
 DOMAIN-SUFFIX,chromewebstore.google.com,Chrome Web Store
+DOMAIN-SUFFIX,apple.com.cn,Apple (中国大陆)
+DOMAIN-SUFFIX,microsoftstore.com.cn,微软官方商城
+DOMAIN-SUFFIX,wps.cn,WPS Office
 DOMAIN-SUFFIX,uptodown.com,Uptodown
 DOMAIN-SUFFIX,sj.qq.com,应用宝
 DOMAIN-SUFFIX,pc.qq.com,腾讯软件中心

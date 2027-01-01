@@ -29,3 +29,4 @@ DOMAIN-SUFFIX,dictionary.cambridge.org,Cambridge Dictionary
 DOMAIN-SUFFIX,cambridgeone.org,Cambridge One
 DOMAIN-SUFFIX,cambridgeenglish.org,Cambridge English
 DOMAIN-SUFFIX,cambridgeinternational.org,Cambridge International Education
+DOMAIN-SUFFIX,xljsci.com,小绿鲸英文文献阅读器

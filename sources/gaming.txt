@@ -35,3 +35,13 @@ DOMAIN-SUFFIX,humblebundle.com,Humble Bundle
 DOMAIN-SUFFIX,fanatical.com,Fanatical
 DOMAIN-SUFFIX,greenmangaming.com,GreenManGaming
 DOMAIN-SUFFIX,indiegala.com,IndieGala
+DOMAIN-SUFFIX,lichess.org,Lichess
+DOMAIN-SUFFIX,chess.com,Chess.com
+DOMAIN-SUFFIX,2048.gg,2048 Game
+DOMAIN-SUFFIX,chess.z3web.cn,中国象棋在线玩
+DOMAIN-SUFFIX,cn.puzzle-loop.com,数回
+DOMAIN-SUFFIX,passer-by.com,路人甲
+DOMAIN-SUFFIX,idiomgame.com,成语游戏大全
+DOMAIN-SUFFIX,number-sliding-puzzle-game.2play.top,数字华容道
+DOMAIN-SUFFIX,zty.pe,ZType
+DOMAIN-SUFFIX,handle.antfu.me,汉兜

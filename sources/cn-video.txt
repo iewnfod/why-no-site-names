@@ -13,3 +13,5 @@ DOMAIN-SUFFIX,cctv.com,央视网
 DOMAIN-SUFFIX,yangshipin.cn,央视频
 DOMAIN-SUFFIX,miguvideo.com,咪咕视频
 DOMAIN-SUFFIX,ximalaya.com,喜马拉雅
+DOMAIN-SUFFIX,yixi.tv,一席
+DOMAIN-SUFFIX,docuchina.cn,中国纪录片网
