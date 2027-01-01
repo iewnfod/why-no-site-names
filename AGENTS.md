@@ -28,6 +28,7 @@ or reach the network, say so and stop — a missing rule costs nothing, a wrong 
 | `optional/gray-*.txt` | gray sites split by type: `gray-software` (cracked / pirated / drive-by-download), `gray-media` (pirated streaming / music), `gray-ebooks` (pirated ebooks), `gray-netdisk` (netdisk search / sharing) — **never** put these in `sources/` |
 | `dist/` | generated, git-ignored. **Never commit or edit by hand**; CI publishes it to the `dist` / `dist-all` branches |
 | `build.ts` | parser + validator + exporters (Node ≥ 22.6, zero deps). Do not loosen it to make a rule pass |
+| `tools/site-meta.ts` | reads what a homepage calls itself (`og:site_name`, `WebSite` JSON-LD) for Step 3; writes nothing |
 
 **File header** — every rule file starts with three comment lines, then a blank line:
 
@@ -50,9 +51,22 @@ DOMAIN-KEYWORD,<word>,<Name>                # only for genuinely patterned famil
 REGEX,<regex>,<Name>                        # same; rare
 ```
 
-**Names**: the site's own official name. Chinese sites → Chinese name; international sites → English name.
-No English commas, no control characters, no trailing punctuation, no emoji. Keep under ~40 characters.
-If a site renamed itself, change the name and note the old one in a `#` comment.
+Any of them may take an **optional 4th field of alternate names**, separated by `|`:
+`DOMAIN-SUFFIX,bt.cn,宝塔面板,宝塔|BT Panel`. It is exported as `alternateNames: string[]` (`[]` when
+absent); `name` is unchanged, so consumers that only read `name` are unaffected.
+
+**Alternate names**: abbreviations and short forms, the site's name in its other language, former names.
+Same character rules as `name`, plus: not equal to `name`, no duplicates, no `|` inside an item.
+Take them from a source, in this order — the site's own `WebSite.alternateName` (Step 3) → an abbreviation
+the site itself uses in its navigation or docs → the former name. Leave the field out when there is no source.
+
+**Names**: the site's own official name. What the homepage calls itself (`WebSite` JSON-LD `name`, then
+`og:site_name`; see Step 3) is the preferred source. Chinese sites → Chinese name; international sites →
+English name — when a site declares itself in the other language, keep this rule for `name` and put the
+declared form in the alternate names. No English commas, no control characters, no trailing punctuation,
+no emoji. Keep under ~40 characters (Google truncates long site names on small screens).
+If a site renamed itself, change the name and note the old one in a `#` comment; the former name may also
+go into the alternate names.
 
 ## Verification protocol (non-negotiable)
 
@@ -89,10 +103,21 @@ curl -sIL -A 'Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0' https://<domain>/ |
 
 ```bash
 curl -sL -A 'Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0' https://<domain>/ | grep -oE '<title[^>]*>[^<]{0,80}' | head -1
+node tools/site-meta.ts <domain>                    # title + og:site_name + WebSite JSON-LD (name / alternateName / url)
+proxychains -q node tools/site-meta.ts <domain>     # same, through a proxy, when the direct request fails
 ```
 
 The `<title>` (or page text) must correspond to the name you are writing. An empty title means the page is
 JavaScript-rendered — that is **not** a pass; move to Step 4 and get an independent confirmation.
+
+The second command reads the site's **self-declared name**: `og:site_name` and the `WebSite` JSON-LD on the
+homepage. Per Google's site-name documentation these are the signals Google weighs first, and they are the
+preferred source for `name` (`WebSite.alternateName` likewise for alternate names). Two limits:
+
+- Many sites declare nothing — of 18 reachable homepages sampled, 9 had `og:site_name`, 3 had `WebSite.name`,
+  1 had `alternateName`. "Not declared" is not a failure; keep going with `<title>` and Step 4.
+- A declared name says nothing about who owns the domain — any homepage can claim any name. Step 4 is still
+  required for every rule.
 
 This step exists because look-alike domains are real. `ftb.org` is a food bank in Tampa; Feed The Beast
 (the Minecraft modpacks) is `feed-the-beast.com`. Only the title caught it.
@@ -112,14 +137,21 @@ A search-engine snippet is not a source. If nothing authoritative links the doma
 Put this table in the PR description, one row per domain, filled with the real output:
 
 ```
-| domain | dig | curl | title | cross-check |
-|---|---|---|---|---|
-| artificialanalysis.ai | A 104.26.x.x | 200 | AI Model & API Providers Analysis \| Artificial Analysis | site footer → x.com/@ArtificialAnlys |
+| domain | dig | curl | title | self-declared | cross-check |
+|---|---|---|---|---|---|
+| artificialanalysis.ai | A 104.26.x.x | 200 | AI Model & API Providers Analysis \| Artificial Analysis | — | site footer → x.com/@ArtificialAnlys |
 ```
+
+`self-declared` is the part of the `tools/site-meta.ts` output that matters, e.g. `og:site_name=宝塔面板;
+WebSite.name=宝塔面板; alt=宝塔 \| BT Panel`, or `—` when the homepage declares nothing (escape `|` as `\|`).
 
 A reviewer should be able to re-run your commands and get the same answer.
 
 ## Choosing the rule
+
+Google's [site-name documentation](https://developers.google.com/search/docs/appearance/site-names) defines a
+"site" as a domain or a subdomain, treats `www.` / `m.` as the same site as the bare domain, and does not name
+sub-directories. The rule types below follow that model.
 
 1. **Type**: `DOMAIN-SUFFIX` unless a subdomain deserves its own name (`DOMAIN-SUFFIX,taobao.com,淘宝` **and**
    `DOMAIN,www.2.taobao.com,闲鱼`). Reach for `DOMAIN-KEYWORD` / `REGEX` only when a whole family shares a
@@ -148,6 +180,7 @@ plus the exact commands you ran. CI runs both `--check` commands on every PR.
 - [ ] `DOMAIN-SUFFIX` by default; no `www.`; lowercase
 - [ ] Names: official, right language, no English commas, no control characters
 - [ ] New/renamed sites have a `#` comment with the former name
+- [ ] Alternate names, if any, come from the site's own `alternateName` or an official source, and are in the evidence table
 - [ ] `node build.ts --check` and `node build.ts --check --with-optional` → OK
 - [ ] Nothing gray in `sources/`; nothing unrelated reformatted or reordered (the build sorts rules)
 
@@ -155,6 +188,7 @@ plus the exact commands you ran. CI runs both `--check` commands on every PR.
 
 - Do not add a rule you could not verify, "for completeness" or because the site is famous.
 - Do not trust your memory of TLDs, brands, or corporate acquisitions — domains change hands and sites move.
+- Do not treat a self-declared `WebSite.name` / `og:site_name` as proof that the domain belongs to that site — it only says what the homepage calls itself. Step 4 is still required.
 - Do not commit `dist/` (it is git-ignored and published by CI), and do not weaken validation in `build.ts` to make a rule pass; fix the data.
 - Do not resolve a same-domain-different-name conflict by guessing — leave it out and ask in the PR.
 - Do not add wildcard patterns; a suffix already covers subdomains.

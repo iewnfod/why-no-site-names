@@ -15,6 +15,7 @@ DOMAIN-SUFFIX,wikipedia.org,Wikipedia     # the domain and all its subdomains (m
 DOMAIN,weixin.qq.com,微信                 # exact hostname only
 DOMAIN-KEYWORD,github,GitHub              # substring match (use sparingly)
 REGEX,^.*\.ac\.uk$,UK Universities        # regular expression on the hostname
+DOMAIN-SUFFIX,bt.cn,宝塔面板,宝塔|BT Panel  # optional 4th field: alternate names, |-separated
 ```
 
 | Type | Matches when |
@@ -25,6 +26,8 @@ REGEX,^.*\.ac\.uk$,UK Universities        # regular expression on the hostname
 | `REGEX` | hostname matches the regex |
 
 Hostnames are lowercased and stripped of a trailing dot; the first match wins by priority `DOMAIN` > `DOMAIN-SUFFIX` > `DOMAIN-KEYWORD` > `REGEX`. Names never contain an English comma.
+
+Any rule may carry an optional 4th field of **alternate names**, separated by `|`: abbreviations, short forms, the name in the site's other language, a former name. They come from a source the site itself publishes — its homepage `WebSite.alternateName`, its own navigation or docs. They are exported as `alternateNames` in the full formats only; `name` is unchanged, so consumers that read `name` are not affected.
 
 ## Using the data
 
@@ -39,8 +42,8 @@ Grab whatever format suits you. Inside the two branches the files sit at the roo
 
 | File | Shape |
 |---|---|
-| `dist/site-names.json` | `{ meta, rules: [{ type, pattern, name, category, optional }] }` — full fidelity |
-| `dist/site-names.simple.json` | `{ meta, domain: {...}, suffix: {...} }` — flat maps, covers 99% of use |
+| `dist/site-names.json` | `{ meta, rules: [{ type, pattern, name, alternateNames, category, optional }] }` — full fidelity |
+| `dist/site-names.simple.json` | `{ meta, domain: {...}, suffix: {...} }` — flat maps of `name` only, covers 99% of use |
 | `dist/site-names.toml` | `[meta]` + `[[rules]]` |
 | `dist/site-names.yaml` | same structure as JSON |
 
@@ -94,6 +97,15 @@ Instead of adding universities from memory one by one, [tools/fetch-universities
 proxychains -q node tools/fetch-universities.ts --cn 120 --world 100 --stage sparql --cache /tmp/opencode/wd.json
 # verification runs direct:
 node tools/fetch-universities.ts --cn 120 --world 100 --stage verify --cache /tmp/opencode/wd.json
+```
+
+## Self-declared site names
+
+[tools/site-meta.ts](./tools/site-meta.ts) prints what a homepage calls itself — `og:site_name`, the `WebSite` JSON-LD `name` / `alternateName`, and `<title>` — one JSON line per domain, serially, writing nothing. It is the Step 3 helper from [AGENTS.md](AGENTS.md). Many sites declare nothing; `<title>` and an official source then decide.
+
+```bash
+node tools/site-meta.ts bt.cn
+proxychains -q node tools/site-meta.ts developer.mozilla.org   # when direct access fails
 ```
 
 ## Contributing
