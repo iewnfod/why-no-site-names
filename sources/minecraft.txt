@@ -3,7 +3,7 @@
 # section: 游戏 · 桌游
 # section: Games · Tabletop
 
-DOMAIN-SUFFIX,minecraft.net,Minecraft 官网
+DOMAIN-SUFFIX,minecraft.net,Minecraft.net
 DOMAIN-SUFFIX,mojang.com,Mojang
 DOMAIN-SUFFIX,minecraft.wiki,Minecraft Wiki
 DOMAIN-SUFFIX,mcmod.cn,MC百科

@@ -13,7 +13,7 @@ DOMAIN-SUFFIX,xiaoheihe.cn,小黑盒
 DOMAIN-SUFFIX,steampy.com,SteamPy
 DOMAIN-SUFFIX,sonkwo.com,杉果游戏
 DOMAIN-SUFFIX,steamdb.info,SteamDB
-DOMAIN-SUFFIX,steamcommunity.com,Steam 社区
+DOMAIN-SUFFIX,steamcommunity.com,Steam Community,Steam 社区
 DOMAIN-SUFFIX,keylol.com,其乐 Keylol
 DOMAIN-SUFFIX,indienova.com,indienova
 DOMAIN-SUFFIX,gamersky.com,游民星空

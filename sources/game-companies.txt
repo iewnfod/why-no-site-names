@@ -76,15 +76,15 @@ DOMAIN-SUFFIX,ubisoft.com,Ubisoft
 DOMAIN-SUFFIX,ea.com,EA
 DOMAIN-SUFFIX,supercell.com,Supercell
 DOMAIN-SUFFIX,nintendo.com,Nintendo
-DOMAIN-SUFFIX,nintendo.co.jp,任天堂
+DOMAIN-SUFFIX,nintendo.co.jp,Nintendo,任天堂
 DOMAIN-SUFFIX,playstation.com,PlayStation
 DOMAIN-SUFFIX,xbox.com,Xbox
 DOMAIN-SUFFIX,sega.com,SEGA
-DOMAIN-SUFFIX,sega.co.jp,世嘉
-DOMAIN-SUFFIX,bandainamcoent.co.jp,万代南梦宫娱乐
+DOMAIN-SUFFIX,sega.co.jp,SEGA,世嘉
+DOMAIN-SUFFIX,bandainamcoent.co.jp,Bandai Namco Entertainment,万代南梦宫娱乐
 DOMAIN-SUFFIX,bandainamcoent.com,Bandai Namco Entertainment
 DOMAIN-SUFFIX,konami.com,KONAMI
-DOMAIN-SUFFIX,koeitecmo.co.jp,光荣特库摩
+DOMAIN-SUFFIX,koeitecmo.co.jp,Koei Tecmo,光荣特库摩
 DOMAIN-SUFFIX,square-enix.com,SQUARE ENIX
 DOMAIN-SUFFIX,capcom.com,Capcom
 DOMAIN-SUFFIX,fromsoftware.jp,FromSoftware

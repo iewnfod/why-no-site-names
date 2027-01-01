@@ -26,8 +26,8 @@ DOMAIN-SUFFIX,foxnews.com,Fox News
 DOMAIN-SUFFIX,spiegel.de,DER SPIEGEL
 DOMAIN-SUFFIX,lemonde.fr,Le Monde
 DOMAIN-SUFFIX,nhk.or.jp,NHK
-DOMAIN-SUFFIX,asahi.com,朝日新闻
-DOMAIN-SUFFIX,nikkei.com,日本经济新闻
-DOMAIN-SUFFIX,scmp.com,南华早报
-DOMAIN-SUFFIX,zaobao.com.sg,联合早报
+DOMAIN-SUFFIX,asahi.com,The Asahi Shimbun,朝日新闻
+DOMAIN-SUFFIX,nikkei.com,Nikkei,日本经济新闻
+DOMAIN-SUFFIX,scmp.com,South China Morning Post,南华早报
+DOMAIN-SUFFIX,zaobao.com.sg,Lianhe Zaobao,联合早报
 DOMAIN-SUFFIX,dailymail.com,Daily Mail

@@ -35,14 +35,14 @@ DOMAIN-SUFFIX,ucl.ac.uk,UCL
 DOMAIN-SUFFIX,ed.ac.uk,University of Edinburgh
 DOMAIN-SUFFIX,ethz.ch,ETH Zürich
 DOMAIN-SUFFIX,epfl.ch,EPFL
-DOMAIN-SUFFIX,tum.de,慕尼黑工业大学
-DOMAIN-SUFFIX,rwth-aachen.de,亚琛工业大学
+DOMAIN-SUFFIX,tum.de,TU Munich,慕尼黑工业大学
+DOMAIN-SUFFIX,rwth-aachen.de,RWTH Aachen University,亚琛工业大学
 DOMAIN-SUFFIX,kaist.ac.kr,KAIST
-DOMAIN-SUFFIX,snu.ac.kr,首尔国立大学
-DOMAIN-SUFFIX,u-tokyo.ac.jp,东京大学
-DOMAIN-SUFFIX,kyoto-u.ac.jp,京都大学
-DOMAIN-SUFFIX,nus.edu.sg,新加坡国立大学
-DOMAIN-SUFFIX,ntu.edu.sg,南洋理工大学
+DOMAIN-SUFFIX,snu.ac.kr,Seoul National University,首尔国立大学
+DOMAIN-SUFFIX,u-tokyo.ac.jp,The University of Tokyo,东京大学
+DOMAIN-SUFFIX,kyoto-u.ac.jp,Kyoto University,京都大学
+DOMAIN-SUFFIX,nus.edu.sg,National University of Singapore,新加坡国立大学
+DOMAIN-SUFFIX,ntu.edu.sg,Nanyang Technological University,南洋理工大学
 DOMAIN-SUFFIX,au.dk,Aarhus University
 DOMAIN-SUFFIX,ugent.be,Ghent University
 DOMAIN-SUFFIX,uni-heidelberg.de,Heidelberg University
