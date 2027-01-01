@@ -12,3 +12,5 @@ DOMAIN-SUFFIX,xcyycn.com,星辰影院
 DOMAIN-SUFFIX,youvod.tv,YOU视频
 DOMAIN-SUFFIX,qinggua.net,青瓜影院
 DOMAIN-SUFFIX,music.txqq.pro,全网音乐免费下载
+DOMAIN-SUFFIX,vidhub.tv,Vidhub视频库
+DOMAIN-SUFFIX,vidhub.link,Vidhub视频库
