@@ -9,3 +9,5 @@ DOMAIN-SUFFIX,115.com,115网盘
 DOMAIN-SUFFIX,xunlei.com,迅雷
 DOMAIN-SUFFIX,360.cn,360
 DOMAIN-SUFFIX,youdao.com,网易有道
+DOMAIN-SUFFIX,quark.cn,夸克
+DOMAIN-SUFFIX,pan.quark.cn,夸克网盘

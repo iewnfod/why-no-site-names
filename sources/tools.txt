@@ -59,3 +59,4 @@ DOMAIN-SUFFIX,webpagetest.org,WebPageTest
 DOMAIN-SUFFIX,gtmetrix.com,GTmetrix
 DOMAIN-SUFFIX,validator.w3.org,W3C Validator
 DOMAIN-SUFFIX,ipwhois.io,IPWHOIS.io
+DOMAIN-SUFFIX,similarweb.com,Similarweb
