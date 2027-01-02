@@ -13,3 +13,7 @@ DOMAIN-SUFFIX,booking.com,Booking.com
 DOMAIN-SUFFIX,amazon.com,Amazon
 DOMAIN-SUFFIX,imdb.com,IMDb
 DOMAIN-SUFFIX,ebay.com,eBay
+DOMAIN-SUFFIX,blog.youtube,YouTube Insider
+DOMAIN-SUFFIX,about.youtube,About YouTube
+DOMAIN-SUFFIX,youtubekids.com,YouTube Kids
+DOMAIN-SUFFIX,dailymotion.com,Dailymotion

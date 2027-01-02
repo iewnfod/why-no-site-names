@@ -46,3 +46,4 @@ DOMAIN-SUFFIX,aippt.cn,AiPPT
 DOMAIN-SUFFIX,cappt.cc,咔片PPT
 DOMAIN-SUFFIX,wordflower.cn,妙笔生花
 DOMAIN-SUFFIX,zhipuai.cn,智谱,Z.ai
+DOMAIN-SUFFIX,minimax.cn,MiniMax

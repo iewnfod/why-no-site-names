@@ -21,3 +21,17 @@ DOMAIN-SUFFIX,yandex.com,Yandex
 DOMAIN-SUFFIX,moegirl.org.cn,萌娘百科
 DOMAIN-SUFFIX,so.com,360搜索
 DOMAIN-SUFFIX,sogou.com,搜狗
+DOMAIN-SUFFIX,zh.wikipedia.org,维基百科
+DOMAIN-SUFFIX,wiktionary.org,Wiktionary
+DOMAIN-SUFFIX,zh.wiktionary.org,維基詞典
+DOMAIN-SUFFIX,wikibooks.org,Wikibooks
+DOMAIN-SUFFIX,wikisource.org,Wikisource
+DOMAIN-SUFFIX,wikiquote.org,Wikiquote
+DOMAIN-SUFFIX,wikinews.org,Wikinews
+DOMAIN-SUFFIX,wikiversity.org,Wikiversity
+DOMAIN-SUFFIX,wikivoyage.org,Wikivoyage
+DOMAIN-SUFFIX,wikidata.org,Wikidata
+DOMAIN-SUFFIX,mediawiki.org,MediaWiki
+DOMAIN-SUFFIX,commons.wikimedia.org,Wikimedia Commons
+DOMAIN-SUFFIX,merriam-webster.com,Merriam-Webster
+DOMAIN-SUFFIX,dictionary.com,Dictionary.com

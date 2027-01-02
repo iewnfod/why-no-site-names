@@ -36,3 +36,4 @@ DOMAIN-SUFFIX,codeberg.org,Codeberg
 DOMAIN-SUFFIX,launchpad.net,Launchpad
 DOMAIN-SUFFIX,gnu.org,GNU
 DOMAIN-SUFFIX,opencollective.com,Open Collective
+DOMAIN-SUFFIX,gitcode.com,AtomGit

@@ -50,3 +50,4 @@ DOMAIN-SUFFIX,monica.im,Monica
 DOMAIN-SUFFIX,deepl.com,DeepL
 DOMAIN-SUFFIX,copilot.microsoft.com,Microsoft Copilot
 DOMAIN-SUFFIX,kleap.co,Kleap
+DOMAIN-SUFFIX,claude.com,Claude
