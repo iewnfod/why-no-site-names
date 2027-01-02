@@ -31,7 +31,7 @@ Any rule may carry an optional 4th field of **alternate names**, separated by `|
 
 ## Using the data
 
-The build output is not committed. CI rebuilds it on every push to `main` and force-pushes it to two branches:
+The build output is not committed. CI rebuilds it on every push to `main` and pushes it to two branches:
 
 | Branch | Built from |
 | --- | --- |

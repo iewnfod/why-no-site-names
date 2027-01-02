@@ -50,16 +50,31 @@ jobs:
       - run: node build.ts ${{ matrix.args }}
       - name: Add branch README
         run: cp .github/dist-README.md dist/README.md
-      - name: Force-push to ${{ matrix.branch }}
+      - name: Push to ${{ matrix.branch }}
+        # Commits on top of the existing branch so the build history stays
+        # browsable; the first run (branch missing) starts from an empty history.
+        # The worktree shares .git/config with the checkout, so the credentials
+        # actions/checkout stored apply to the push. --orphan needs git >= 2.42.
         run: |
-          cd dist
-          git init -b "$BRANCH"
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then
+            git worktree add --detach publish "origin/$BRANCH"
+          else
+            git worktree add --orphan -b "$BRANCH" publish
+          fi
+          # --ignore-times: the default quick check (size + whole-second mtime)
+          # skips a same-size file that changed within one second, and the build
+          # and this checkout usually land in the same second.
+          rsync -a --ignore-times --delete --exclude=.git dist/ publish/
+          cd publish
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          if git diff --cached --quiet; then
+            echo "Build output unchanged, nothing to commit"
+            exit 0
+          fi
           git commit -m "Build of ${{ github.repository }}@${{ github.sha }}"
-          git remote add origin "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}"
-          git push -f origin "$BRANCH"
+          git push origin HEAD:refs/heads/"$BRANCH"
         env:
           BRANCH: ${{ matrix.branch }}
 
